@@ -575,7 +575,26 @@ export const articles: Article[] = [
         body: "Ons bod houdt rekening met:\n\n• Geschatte renovatiekost (structurele gebreken wegen zwaarder dan cosmetische)\n• Staat van de elektriciteit, dakbedekking, riolering en verwarmingsinstallatie\n• Aanwezigheid van asbest\n• EPC-label en geschatte energetische investeringen\n• Marktwaarde van vergelijkbare panden in de buurt na renovatie\n\nWij zijn transparant over onze berekening en leggen u uit hoe we tot ons bod zijn gekomen.",
       },
     ],
-    relatedArticles: ["keuringen-bij-verkoop-woning", "epc-attest-antwerpen", "verkoop-kosten-berekenen", "huis-verkopen-na-brand-of-schade", "woning-verkopen-met-krakers-of-domiciliefraude", "beschermd-monument-erfgoedwoning-verkopen", "verwaarloosde-woning-heffing-verkopen", "onafgewerkte-verbouwing-of-bouwwerf-verkopen", "oude-woning-zonder-bouwvergunning-vermoeden-van-vergunning", "zonevreemde-woning-verkopen", "pand-verkopen-aan-projectontwikkelaar", "betwiste-perceelsgrens-woning-verkopen", "renovatiekosten-oud-pand-berekenen", "renoveren-of-verkopen-oud-pand", "gemene-muur-en-muurovername-bij-verkoop-woning"],
+    relatedArticles: [
+      "keuringen-bij-verkoop-woning",
+      "epc-attest-antwerpen",
+      "verkoop-kosten-berekenen",
+      "huis-verkopen-na-brand-of-schade",
+      "woning-verkopen-met-krakers-of-domiciliefraude",
+      "beschermd-monument-erfgoedwoning-verkopen",
+      "verwaarloosde-woning-heffing-verkopen",
+      "onafgewerkte-verbouwing-of-bouwwerf-verkopen",
+      "oude-woning-zonder-bouwvergunning-vermoeden-van-vergunning",
+      "zonevreemde-woning-verkopen",
+      "pand-verkopen-aan-projectontwikkelaar",
+      "betwiste-perceelsgrens-woning-verkopen",
+      "renovatiekosten-oud-pand-berekenen",
+      "renoveren-of-verkopen-oud-pand",
+      "gemene-muur-en-muurovername-bij-verkoop-woning",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
+      "te-renoveren-huis-verkopen-antwerpen",
+    ],
     relatedSituations: ["opknappand-verkopen", "huis-verkopen-bij-erfenis"],
     faqs: [
       {
@@ -885,7 +904,18 @@ export const articles: Article[] = [
         body: "Wij kopen woningen met EPC-label E, F en ook D rechtstreeks aan — ook als ze renovatieplichtig zijn na onze aankoop. De renovatieverplichting gaat over op ons als koper. Wij rekenen de renovatiekost intern in en trekken die niet ongefundeerd van uw prijs af: wij baseren ons op werkelijke renovatieramingen, niet op overdreven angstcijfers.\n\nVoordelen voor u als eigenaar:\n• Geen voorafgaande renovatie nodig\n• Geen keuringskosten (EPC, elektriciteit, asbest) — die zijn voor ons\n• Geen makelaar, geen commissie\n• Schriftelijk bod na één bezoek\n• Akte binnen 2 tot 3 maanden\n\nWij leggen u bij het bezoek transparant uit hoe wij het EPC-label meewegen in ons bod. U beslist vrijblijvend.",
       },
     ],
-    relatedArticles: ["epc-attest-antwerpen", "keuringen-bij-verkoop-woning", "pand-in-slechte-staat-verkopen", "verhuurd-pand-verkopen-conformiteitsattest-woningkwaliteit", "beschermd-monument-erfgoedwoning-verkopen", "renoveren-of-verkopen-oud-pand", "renovatiekosten-oud-pand-berekenen", "oud-gebouw-te-renoveren-pand-verkopen"],
+    relatedArticles: [
+      "epc-attest-antwerpen",
+      "keuringen-bij-verkoop-woning",
+      "pand-in-slechte-staat-verkopen",
+      "verhuurd-pand-verkopen-conformiteitsattest-woningkwaliteit",
+      "beschermd-monument-erfgoedwoning-verkopen",
+      "renoveren-of-verkopen-oud-pand",
+      "renovatiekosten-oud-pand-berekenen",
+      "oud-gebouw-te-renoveren-pand-verkopen",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "te-renoveren-appartement-verkopen",
+    ],
     relatedSituations: ["opknappand-verkopen", "verkopen-zonder-makelaar"],
     faqs: [
       {
@@ -1192,7 +1222,16 @@ export const articles: Article[] = [
         body: "wijkopenpanden.be is een vastgoedopkoper actief in Antwerpen en de directe omstreken. Ons proces:\n\n1. U vraagt een bod aan via het contactformulier of belt ons.\n2. Wij plannen een bezoek — doorgaans binnen 2 werkdagen.\n3. Tijdens het bezoek bekijken wij de woning grondig: structuur, EPC, elektriciteit, dak, inrichting.\n4. Binnen 24 uur na het bezoek ontvangt u een schriftelijk bod met een duidelijke toelichting.\n5. U beslist vrijblijvend. Geen tijdsdruk, geen clausules.\n6. Akkoord? Wij plannen de notariële akte. Gemiddelde doorlooptijd: 2 tot 3 maanden.\n\nWij betalen:\n• Alle keuringen (EPC, elektriciteit, asbest)\n• De ontruiming van de woning\n• Registratierechten en notariskosten aan koperskant\n\nU betaalt niets extra. Het bod is wat u ontvangt.",
       },
     ],
-    relatedArticles: ["commissie-makelaar-belgie", "hoelang-duurt-huis-verkopen-belgie", "huis-verkopen-antwerpen-gids", "keuringen-bij-verkoop-woning", "pand-in-slechte-staat-verkopen", "huis-verkopen-aan-opkoper-verstandig", "fouten-bij-verkopen-aan-opkoper"],
+    relatedArticles: [
+      "commissie-makelaar-belgie",
+      "hoelang-duurt-huis-verkopen-belgie",
+      "huis-verkopen-antwerpen-gids",
+      "keuringen-bij-verkoop-woning",
+      "pand-in-slechte-staat-verkopen",
+      "huis-verkopen-aan-opkoper-verstandig",
+      "fouten-bij-verkopen-aan-opkoper",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+    ],
     relatedSituations: ["verkopen-zonder-makelaar", "opknappand-verkopen", "huis-verkopen-bij-erfenis", "vastgoedopkoper-antwerpen"],
     faqs: [
       {
@@ -1328,7 +1367,17 @@ export const articles: Article[] = [
         body: "Als u wilt investeren om de verkoopprijs te verhogen, zijn dit de ingrepen met de beste return:\n\nHoog rendement:\n• Dakisolatie of dakvernieuwing — zichtbaar, sterk effect op EPC en verkoopprijs\n• Nieuwe condensatieketel of warmtepomp — verbetert EPC, geeft koper zekerheid\n• Neutraliseren en opfrissen: professioneel schilderwerk in neutrale kleuren\n\nLaag rendement (investering wordt zelden terugverdiend):\n• Nieuwe keuken of badkamer — smaakgebonden, koper wil vaak toch zijn eigen keuze\n• Vloervervanging — koper ziet het, maar betaalt er niet evenredig voor\n• Uitbreidingen of aanbouwen — duur, lang, en vereisen vergunning\n\nVuistregel: renoveer alleen als de investering minstens 1,5× terugkomt in een hogere verkoopprijs. In de praktijk is dat zelden het geval bij grote ingrepen.",
       },
     ],
-    relatedArticles: ["energie-renovatieplicht-vlaanderen-2026", "huis-verkopen-antwerpen-gids", "pand-in-slechte-staat-verkopen", "wanneer-beste-moment-woning-verkopen", "commissie-makelaar-belgie", "pand-laten-schatten-schattingsverslag", "renoveren-of-verkopen-oud-pand", "renovatiekosten-oud-pand-berekenen"],
+    relatedArticles: [
+      "energie-renovatieplicht-vlaanderen-2026",
+      "huis-verkopen-antwerpen-gids",
+      "pand-in-slechte-staat-verkopen",
+      "wanneer-beste-moment-woning-verkopen",
+      "commissie-makelaar-belgie",
+      "pand-laten-schatten-schattingsverslag",
+      "renoveren-of-verkopen-oud-pand",
+      "renovatiekosten-oud-pand-berekenen",
+      "te-renoveren-huis-verkopen-antwerpen",
+    ],
     relatedSituations: ["opknappand-verkopen", "verkopen-zonder-makelaar", "schatting-pand"],
     faqs: [
       {
@@ -2048,7 +2097,7 @@ export const articles: Article[] = [
     metaDescription:
       "Aansprakelijk als verkoper voor verborgen gebreken? Wanneer geldt de vrijwaringsplicht en hoe beschermt een as-is-clausule u? Uitleg voor 2026.",
     publishedAt: "2026-06-23",
-    updatedAt: "2026-06-23",
+    updatedAt: "2026-12-04",
     intro:
       "Veel verkopers vrezen dat ze na de notariële akte nog jaren kunnen worden aangesproken voor gebreken die de koper ontdekt. Die angst is begrijpelijk — maar de werkelijkheid is genuanceerder. De Belgische wet beschermt verkopers te goeder trouw, en er zijn concrete manieren om uw aansprakelijkheid te beperken. In dit artikel leggen we uit wanneer u als verkoper wél aansprakelijk bent, wanneer niet, en wat u kunt doen om risico's te vermijden.",
     sections: [
@@ -2062,7 +2111,7 @@ export const articles: Article[] = [
       },
       {
         heading: "Verjaringstermijn: hoe lang bent u aansprakelijk?",
-        body: "Sinds de hervorming van het verbintenissenrecht in 2021 (inwerkingtreding 1 januari 2023) gelden de volgende regels:\n\n• De koper moet de rechtsvordering instellen binnen **één jaar na de ontdekking** van het verborgen gebrek\n• De ontdekking moet plaatsvinden binnen een **redelijke termijn** na de eigendomsoverdracht\n• Er geldt een **absolute verjaringstermijn van 10 jaar** na de levering van het goed, waarna geen vordering meer mogelijk is\n\nVóór 2023 gold een verjaringstermijn van 5 jaar na de ontdekking — die is dus verlengd naar 10 jaar. Voor overeenkomsten gesloten vóór 1 januari 2023 geldt nog de oude regeling.\n\nIn de praktijk betekent dit: als een koper drie jaar na de aankoop een ernstig structureel probleem ontdekt, heeft hij nog één jaar om te dagvaarden — mits hij dit redelijk snel na ontdekking doet. U kunt als verkoper dus tot 10 jaar na de akte worden aangesproken.",
+        body: "De wet noemt geen vast aantal maanden of jaren. Volgens **artikel 1648 van het oud Burgerlijk Wetboek** moet de koper zijn vordering instellen **binnen een korte tijd**, te beoordelen naargelang de aard van het gebrek en de plaatselijke gebruiken. De rechter oordeelt dus geval per geval:\n\n• Rechters kijken vooral naar hoe snel de koper in actie kwam nadat hij het gebrek ontdekte\n• Een koper die na de ontdekking maandenlang niets onderneemt, riskeert dat zijn vordering te laat komt\n• Onderhandelingen of een deskundigenonderzoek kunnen verklaren waarom het langer duurde\n\nReken er dus niet op dat de tijd het probleem voor u oplost. Uw beste bescherming is een goed opgestelde vrijwaringsclausule en een eerlijke melding van wat u weet; beide komen hieronder aan bod.\n\n**Wat verandert er op 1 september 2027?** Op die datum treedt Boek 7 van het Burgerlijk Wetboek over de bijzondere contracten in werking, voor overeenkomsten die vanaf dan gesloten worden. Volgens de eerste commentaren van advocatenkantoren maakt de korte tijd dan plaats voor een kennisgeving binnen een redelijke termijn, met een vrijwaringstermijn van tien jaar vanaf de levering. Voor een compromis dat vóór 1 september 2027 getekend wordt, blijven de huidige regels gelden.",
       },
       {
         heading: "As-is-clausule: hoe beschermt u zichzelf als verkoper?",
@@ -2087,6 +2136,8 @@ export const articles: Article[] = [
       "sleutels-geven-voor-de-akte-vervroegde-ingebruikname",
       "woning-verkopen-met-lopende-gerechtelijke-procedure-kantmelding",
       "rioolkeuring-en-afkoppeling-bij-verkoop-woning",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
     ],
     relatedSituations: ["opknappand-verkopen", "huis-verkopen-bij-erfenis", "verkopen-zonder-makelaar"],
     faqs: [
@@ -2098,7 +2149,7 @@ export const articles: Article[] = [
       {
         question: "Hoe lang kan een koper mij aanspreken voor verborgen gebreken?",
         answer:
-          "Eén jaar vanaf de ontdekking van het gebrek, met een absolute grens van 10 jaar na de levering van de woning (voor overeenkomsten gesloten vanaf 1 januari 2023). Vóór die datum gold een verjaringstermijn van 5 jaar na ontdekking.",
+          "De wet noemt geen vast aantal maanden of jaren. Volgens artikel 1648 van het oud Burgerlijk Wetboek moet de koper zijn vordering binnen een korte tijd instellen, en de rechter beoordeelt dat naargelang de aard van het gebrek. Voor overeenkomsten vanaf 1 september 2027 gelden de nieuwe regels van Boek 7 van het Burgerlijk Wetboek.",
       },
       {
         question: "Wat is een as-is-clausule en werkt die altijd?",
@@ -2505,7 +2556,13 @@ export const articles: Article[] = [
         body: "De meerderheid van de vertraging bij appartementsverkopen is te herleiden tot de syndicus. Houd rekening met de volgende tijdlijn:\n\n• Week 1: notaris stelt formeel informatieverzoek aan de syndicus (art. 3.94 BW)\n• Week 1 tot 3: syndicus bereidt het dossier voor (wettelijke termijn van vijftien dagen)\n• Week 3 tot 5: notaris verwerkt de informatie, maakt compromis op\n• Week 6 tot 16: gebruikelijke termijn tussen compromis en akte (doorgaans 4 maanden)\n• Akte: notaris verrekent alle schulden en maakt de overdracht definitief\n\nVerkoop via een professionele opkoper zoals wijkopenpanden.be kan de proceduretijden aanzienlijk verkorten. Wij coördineren rechtstreeks met de syndicus, kennen de procedure en zorgen dat alle documenten tijdig beschikbaar zijn voor de notaris.",
       },
     ],
-    relatedArticles: ["notariskosten-woning-verkoop", "mede-eigendom-verkopen", "verborgen-gebreken-woning-verkoop-belgie", "asbestattest-bij-verkoop-woning"],
+    relatedArticles: [
+      "notariskosten-woning-verkoop",
+      "mede-eigendom-verkopen",
+      "verborgen-gebreken-woning-verkoop-belgie",
+      "asbestattest-bij-verkoop-woning",
+      "te-renoveren-appartement-verkopen",
+    ],
     relatedSituations: ["pand-met-huurders-verkopen", "huis-verkopen-bij-erfenis"],
     faqs: [
       {
@@ -3913,7 +3970,7 @@ export const articles: Article[] = [
     metaDescription:
       "Woning ongeschikt of onbewoonbaar verklaard? Zo werken inventaris en heffing, en zo verkoopt u het pand toch rechtsgeldig — uw opties op een rij.",
     publishedAt: "2026-07-02",
-    updatedAt: "2026-07-02",
+    updatedAt: "2026-12-04",
     intro:
       "Een besluit van de burgemeester dat uw woning ongeschikt of onbewoonbaar verklaart, voelt als een stempel die alles blokkeert. Toch is het geen verkoopverbod. Wel start er een strak juridisch traject: opname in de Vlaamse inventaris (VIVOO), een jaarlijkse heffing die progressief stijgt, een herstelplicht en — bij verhuur — zelfs strafrechtelijke risico's. Wie het besluit naast zich neerlegt, ziet de kosten elk jaar oplopen. Wie doordacht handelt, heeft drie uitwegen: renoveren tot een conformiteitsattest, verkopen met correcte vermelding van het statuut, of in uitzonderlijke gevallen slopen of herbestemmen. In dit artikel leest u hoe de procedure en de heffing precies werken, wat u wettelijk moet melden bij een verkoop, en waarom de tijd hier letterlijk geld kost.",
     sections: [
@@ -3923,7 +3980,7 @@ export const articles: Article[] = [
       },
       {
         heading: "De VIVOO-inventaris en de heffing die elk jaar zwaarder weegt",
-        body: "Na het besluit wordt uw woning opgenomen in de **Vlaamse inventaris van ongeschikte en onbewoonbare woningen (VIVOO)**. Staat het pand daar **12 opeenvolgende maanden** op, dan wordt de jaarlijkse heffing — in de volksmond de krotbelasting — verschuldigd, en dat elk jaar opnieuw tot de schrapping.\n\nDe Vlaamse heffing wordt berekend als **geïndexeerd kadastraal inkomen × (P + 1)**. Daarbij is P het aantal periodes van 12 maanden dat de woning ononderbroken op de inventaris staat, met een maximum van 4. Ligt het geïndexeerde KI onder 990 euro, dan rekent de Vlaamse Belastingdienst met 990 euro als minimum. Concreet: de heffing verdubbelt tot vervijfvoudigt naarmate u langer wacht — zelfs voor een bescheiden rijwoning loopt dat na enkele jaren op tot duizenden euro's per jaar.\n\nBelangrijk voor de regio Antwerpen: gemeenten mogen een **eigen heffing** op ongeschikte en onbewoonbare panden invoeren, die dan doorgaans in de plaats komt van de Vlaamse. Stad Antwerpen heeft zo'n eigen belasting, met bedragen die eveneens oplopen per jaar op de inventaris. De precieze tarieven verschillen per gemeente en per aanslagjaar; het mechanisme — hoe langer op de inventaris, hoe duurder — is overal hetzelfde.",
+        body: "Na het besluit wordt uw woning opgenomen in de **Vlaamse inventaris van ongeschikte en onbewoonbare woningen (VIVOO)**. Staat het pand daar **12 opeenvolgende maanden** op, dan wordt de jaarlijkse heffing — in de volksmond de krotbelasting — verschuldigd, en dat elk jaar opnieuw tot de schrapping.\n\nDe Vlaamse heffing wordt sinds aanslagjaar 2021 berekend als **geïndexeerd basisbedrag × (P + 1)**. Het basisbedrag is forfaitair 1.100 euro en wordt jaarlijks geïndexeerd; voor aanslagjaar 2025 was dat 1.300 euro. P is het aantal periodes van 12 maanden dat de woning ononderbroken op de inventaris staat, met een maximum van 4. Tot aanslagjaar 2020 werd nog met het geïndexeerde kadastraal inkomen gerekend. Concreet: de heffing verdubbelt tot vervijfvoudigt naarmate u langer wacht — met het basisbedrag van 2025 loopt dat op van 2.600 euro tot 6.500 euro per jaar.\n\nBelangrijk voor de regio Antwerpen: gemeenten mogen een **eigen heffing** op ongeschikte en onbewoonbare panden invoeren, die dan doorgaans in de plaats komt van de Vlaamse. Stad Antwerpen heeft zo'n eigen belasting, met bedragen die eveneens oplopen per jaar op de inventaris. De precieze tarieven verschillen per gemeente en per aanslagjaar; het mechanisme — hoe langer op de inventaris, hoe duurder — is overal hetzelfde.",
       },
       {
         heading: "Meer dan een belasting: verhuurverbod, herstelplicht en sociaal beheersrecht",
@@ -3949,14 +4006,24 @@ export const articles: Article[] = [
       },
       {
         heading: "Veelgemaakte fouten die u geld kosten",
-        body: "In de praktijk zien we bij eigenaars van geïnventariseerde panden steeds dezelfde valkuilen:\n\n• **Blijven verhuren na het besluit.** Sommige eigenaars laten de huurder zitten \"tot er een oplossing is\". Dat is geen grijze zone maar een misdrijf, met de Wooninspectie en mogelijke strafvervolging als gevolg. Bovendien kan de huurder huurvermindering of terugbetaling eisen.\n• **Verkopen zonder het statuut te vermelden.** Wie de inventarisatie verzwijgt in advertentie, compromis of akte, riskeert de vernietiging van de verkoop of een vordering wegens verborgen gebreken — en de notaris zal het statuut sowieso ontdekken bij zijn opzoekingen.\n• **Jarenlang wachten.** Elke periode van 12 maanden op de inventaris verhoogt de factor P en dus de heffing. Wie vier jaar wacht, betaalt tot vijf keer het geïndexeerde KI per jaar, terwijl het pand verder aftakelt en de renovatieplicht bij verkoop van energieverslindende woningen er nog bovenop komt.\n• **Halfslachtig renoveren.** Enkel de zichtbare gebreken aanpakken zonder hercontrole levert geen schrapping op. Zolang er geen conformiteitsattest of opheffingsbesluit is, blijft de woning op de inventaris staan — en blijft u betalen.\n• **Het beroep als uitstel gebruiken.** Beroep aantekenen zonder dossier wint zelden en verandert niets aan de vastgestelde gebreken. De energie gaat beter naar herstellen of verkopen.",
+        body: "In de praktijk zien we bij eigenaars van geïnventariseerde panden steeds dezelfde valkuilen:\n\n• **Blijven verhuren na het besluit.** Sommige eigenaars laten de huurder zitten \"tot er een oplossing is\". Dat is geen grijze zone maar een misdrijf, met de Wooninspectie en mogelijke strafvervolging als gevolg. Bovendien kan de huurder huurvermindering of terugbetaling eisen.\n• **Verkopen zonder het statuut te vermelden.** Wie de inventarisatie verzwijgt in advertentie, compromis of akte, riskeert de vernietiging van de verkoop of een vordering wegens verborgen gebreken — en de notaris zal het statuut sowieso ontdekken bij zijn opzoekingen.\n• **Jarenlang wachten.** Elke periode van 12 maanden op de inventaris verhoogt de factor P en dus de heffing. Wie vier jaar wacht, betaalt tot vijf keer het geïndexeerde basisbedrag per jaar, terwijl het pand verder aftakelt en de renovatieplicht bij verkoop van energieverslindende woningen er nog bovenop komt.\n• **Halfslachtig renoveren.** Enkel de zichtbare gebreken aanpakken zonder hercontrole levert geen schrapping op. Zolang er geen conformiteitsattest of opheffingsbesluit is, blijft de woning op de inventaris staan — en blijft u betalen.\n• **Het beroep als uitstel gebruiken.** Beroep aantekenen zonder dossier wint zelden en verandert niets aan de vastgestelde gebreken. De energie gaat beter naar herstellen of verkopen.",
       },
       {
         heading: "Verkopen aan een professionele opkoper: de teller stopt bij de akte",
         body: "Op de klassieke markt is een ongeschikt of onbewoonbaar verklaard pand een moeilijk verhaal. Particuliere kopers schrikken van het besluit op de gevel, banken financieren aarzelend, en elke bezichtiging eindigt in dezelfde vragen over de inventaris en de heffing. Ondertussen loopt uw teller door.\n\nVoor een professionele opkoper ligt dat anders. **wijkopenpanden.be** koopt woningen in de regio Antwerpen aan **in de huidige staat**, ook met een ongeschikt- of onbewoonbaarverklaring. Wij kennen de Antwerpse procedures, nemen als koper de herstelplicht over en renoveren het pand tot het opnieuw conform is — precies het scenario waarvoor de tweejarige opschorting voor nieuwe eigenaars bedoeld is. Voor u stopt de heffingsteller bij het verlijden van de akte, en de meldingsplicht wordt correct afgehandeld in samenspraak met de notaris.\n\nPraktisch: u vraagt een **gratis en vrijblijvend bod** aan en krijgt reactie binnen 2 uur, ook in het weekend. Een plaatsbezoek volgt doorgaans binnen 48 uur, waarna u een **schriftelijk gemotiveerd bod** ontvangt. Wij betalen uit eigen middelen — dus geen opschortende voorwaarde van financiering — en u betaalt geen makelaarscommissie. De akte volgt doorgaans 2 tot 3 maanden na akkoord. Zo weet u snel waar u aan toe bent, zonder verdere jaren op de inventaris.",
       },
     ],
-    relatedArticles: ["pand-in-slechte-staat-verkopen", "leegstandsheffing-antwerpen-2026", "huis-verkopen-na-brand-of-schade", "verhuurd-pand-verkopen-conformiteitsattest-woningkwaliteit", "energie-renovatieplicht-vlaanderen-2026", "verborgen-gebreken-woning-verkoop-belgie", "verwaarloosde-woning-heffing-verkopen"],
+    relatedArticles: [
+      "pand-in-slechte-staat-verkopen",
+      "leegstandsheffing-antwerpen-2026",
+      "huis-verkopen-na-brand-of-schade",
+      "verhuurd-pand-verkopen-conformiteitsattest-woningkwaliteit",
+      "energie-renovatieplicht-vlaanderen-2026",
+      "verborgen-gebreken-woning-verkoop-belgie",
+      "verwaarloosde-woning-heffing-verkopen",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
+    ],
     relatedSituations: ["opknappand-verkopen", "pand-met-huurders-verkopen"],
     faqs: [
       {
@@ -4327,7 +4394,7 @@ export const articles: Article[] = [
     metaDescription:
       "Asbestattest verplicht bij verkoop? Sinds 23 november 2022 heeft u er een nodig voor panden van vóór 2001. Zo pakt u het aan en verkoopt u met asbest.",
     publishedAt: "2026-07-09",
-    updatedAt: "2026-07-09",
+    updatedAt: "2026-12-04",
     intro:
       "Ja, u mag een woning met asbest verkopen — asbest in huis is op zich geen verkoopverbod. Sinds 23 november 2022 heeft u bij de verkoop van een gebouw met bouwjaar vóór 2001 in Vlaanderen wél een geldig asbestattest nodig, dat u laat opstellen door een gecertificeerd asbestdeskundige en waarvan u de inhoud vóór het sluiten van de overeenkomst aan de koper meedeelt. Ontbreekt het attest, dan kan de koper tot aan de notariële akte de nietigheid van de verkoop vorderen. In dit artikel leest u wanneer u een attest nodig hebt, wat erin staat, hoe lang het geldig is, wat er speelt bij een appartement, en hoe u een woning met veel asbest tóch vlot verkoopt.",
     sections: [
@@ -4353,7 +4420,7 @@ export const articles: Article[] = [
       },
       {
         heading: "Appartement of mede-eigendom: ook een attest voor de gemene delen",
-        body: "Verkoopt u een **appartement**, dan speelt niet alleen de private kavel maar ook de **gemeenschappelijke delen** van het gebouw. Sinds **1 mei 2025** moet bij de overdracht van een appartement ook een asbestattest voor die gemeenschappelijk gebruikte delen beschikbaar zijn.\n\nDat attest wordt niet per eigenaar, maar voor het hele gebouw opgemaakt en beheerd door de **vereniging van mede-eigenaars (VME)**, doorgaans via de syndicus. Alle VME's moeten uiterlijk **tegen 1 januari 2027** over zo'n attest voor de gemene delen beschikken — een datum die vervroegd werd ten opzichte van de algemene 2032-deadline.\n\nAls verkoper van een appartement vraagt u het attest voor de gemene delen dus best tijdig op bij uw syndicus, naast het attest voor uw eigen kavel. Verkoopt u meerdere wooneenheden tegelijk, dan maakt de deskundige in principe **per wooneenheid een apart attest** op. Meer over de rol van de syndicus en de VME bij een verkoop leest u in ons artikel over een appartement met VME en syndicus verkopen.",
+        body: "Verkoopt u een **appartement**, dan speelt niet alleen de private kavel maar ook de **gemeenschappelijke delen** van het gebouw. **Vanaf 1 januari 2027** moet bij de overdracht van een appartement ook een asbestattest voor die gemene delen aan de koper overhandigd worden; ontbreekt het, dan blokkeert de overdracht volgens de OVAM. Bestaat het attest vandaag al, dan moet u het nu al meedelen.\n\nDat attest wordt niet per eigenaar, maar voor het hele gebouw opgemaakt en beheerd door de **vereniging van mede-eigenaars (VME)**, doorgaans via de syndicus. Alle VME's moeten uiterlijk **op 31 december 2026** over zo'n attest voor de gemene delen beschikken — een datum die vervroegd werd ten opzichte van de algemene 2032-deadline.\n\nAls verkoper van een appartement vraagt u het attest voor de gemene delen dus best tijdig op bij uw syndicus, naast het attest voor uw eigen kavel. Verkoopt u meerdere wooneenheden tegelijk, dan maakt de deskundige in principe **per wooneenheid een apart attest** op. Meer over de rol van de syndicus en de VME bij een verkoop leest u in ons artikel over een appartement met VME en syndicus verkopen.",
       },
       {
         heading: "Wat als het attest ontbreekt — of net veel asbest aantreft?",
@@ -4364,7 +4431,15 @@ export const articles: Article[] = [
         body: "Wie een ouder pand met veel asbest bezit en niet eerst wil investeren in een dure verwijdering, hoeft dat niet te doen om te kunnen verkopen. Naast de klassieke verkoop via een makelaar bestaat de rechtstreekse verkoop aan een **professionele vastgoedkoper** die panden in de huidige staat aankoopt, asbest inbegrepen.\n\nDe klassieke markt voor een woning met veel asbest is beperkt: veel particuliere kopers zoeken een instapklare woning en schrikken terug voor de kosten en het gedoe van een sanering. Daardoor kan de verkoop aanslepen. Een koper die met asbest en renovatie vertrouwd is, kijkt daar anders tegenaan en neemt de verwijdering zelf voor zijn rekening.\n\n**Wijkopenpanden.be** koopt panden in de regio Antwerpen aan in de huidige staat, ook wanneer er asbest aanwezig is of het pand grondig gesaneerd moet worden. U ontvangt binnen 2 uur een reactie op uw aanvraag en na een plaatsbezoek een schriftelijk bod. U betaalt geen commissie, de verplichte attesten en de coördinatie met de notaris zijn inbegrepen, en de akte volgt doorgaans binnen 2 tot 3 maanden. Zo vergelijkt u het bod met wat een verkoop na een volledige asbestverwijdering zou opleveren, en kiest u met volledige informatie.",
       },
     ],
-    relatedArticles: ["keuringen-bij-verkoop-woning", "keuringen-attesten-bij-directe-verkoop", "bodemattest-vlaanderen-verkoop", "pand-in-slechte-staat-verkopen", "appartement-vme-syndicus-verkopen", "hoe-snel-verkopen-en-geld-ontvangen"],
+    relatedArticles: [
+      "keuringen-bij-verkoop-woning",
+      "keuringen-attesten-bij-directe-verkoop",
+      "bodemattest-vlaanderen-verkoop",
+      "pand-in-slechte-staat-verkopen",
+      "appartement-vme-syndicus-verkopen",
+      "hoe-snel-verkopen-en-geld-ontvangen",
+      "te-renoveren-appartement-verkopen",
+    ],
     relatedSituations: ["opknappand-verkopen", "verkopen-zonder-makelaar"],
     faqs: [
       {
@@ -8091,7 +8166,17 @@ export const articles: Article[] = [
         body: "Wij vinden het geen probleem om te zeggen dat een directe verkoop niet voor iedereen de juiste keuze is. Een eigenaar die achteraf het gevoel heeft dat hij overhaast getekend heeft, is voor niemand een goede zaak.\n\nDaarom werken wij zo:\n• U krijgt na één bezoek aan het pand een **schriftelijk, gemotiveerd bod** — u ziet waarop het gebaseerd is\n• Het bod is doorgaans 7 dagen geldig, zodat u het rustig kunt vergelijken\n• Wij vragen **geen exclusiviteit**: u mag ondertussen gerust een makelaar laten schatten\n• Wat in het bod staat, is wat u ontvangt — geen extra kortingen vlak vóór de akte\n• Wij regelen en betalen de keuringen en attesten, en kopen het pand in de staat waarin het zich bevindt\n• U kiest mee de datum van de akte\n\nEn als uit uw eigen rekensom blijkt dat een klassieke verkoop voor u meer oplevert, dan is dat het juiste antwoord. Het bod aanvragen kost u in beide gevallen niets.",
       },
     ],
-    relatedArticles: ["fouten-bij-verkopen-aan-opkoper", "verkoop-kosten-berekenen", "opkoper-of-makelaar-verschil", "betrouwbaar-verkopen-aan-opkoper", "wat-is-een-vastgoedopkoper", "wat-is-mijn-woning-waard-antwerpen", "hoelang-duurt-huis-verkopen-belgie", "woning-staat-al-maanden-te-koop"],
+    relatedArticles: [
+      "fouten-bij-verkopen-aan-opkoper",
+      "verkoop-kosten-berekenen",
+      "opkoper-of-makelaar-verschil",
+      "betrouwbaar-verkopen-aan-opkoper",
+      "wat-is-een-vastgoedopkoper",
+      "wat-is-mijn-woning-waard-antwerpen",
+      "hoelang-duurt-huis-verkopen-belgie",
+      "woning-staat-al-maanden-te-koop",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+    ],
     relatedSituations: ["vastgoedopkoper-antwerpen", "verkopen-zonder-makelaar", "huis-snel-verkopen", "schatting-pand"],
     faqs: [
       {
@@ -9603,6 +9688,10 @@ export const articles: Article[] = [
       "pand-verkopen-aan-projectontwikkelaar",
       "onafgewerkte-verbouwing-of-bouwwerf-verkopen",
       "vastgoedinformatie-aanvragen-bij-verkoop",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
     ],
     relatedSituations: [
       "opknappand-verkopen",
@@ -9724,6 +9813,8 @@ export const articles: Article[] = [
       "keuringen-bij-verkoop-woning",
       "elektriciteitskeuring-niet-conform-verkopen",
       "epc-attest-antwerpen",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
     ],
     relatedSituations: [
       "opknappand-verkopen",
@@ -9953,6 +10044,8 @@ export const articles: Article[] = [
       "verwaarloosde-woning-heffing-verkopen",
       "verkoop-kosten-berekenen",
       "woning-staat-al-maanden-te-koop",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "te-renoveren-appartement-verkopen",
     ],
     relatedSituations: [
       "opknappand-verkopen",
@@ -10307,6 +10400,7 @@ export const articles: Article[] = [
       "onafgewerkte-verbouwing-of-bouwwerf-verkopen",
       "oude-woning-zonder-bouwvergunning-vermoeden-van-vergunning",
       "huis-verkopen-antwerpen-gids",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
     ],
     relatedSituations: [
       "rijhuis-verkopen-antwerpen",
@@ -11685,6 +11779,7 @@ export const articles: Article[] = [
       "erfenis-met-schulden-woning-verkopen",
       "stookolietank-woning-verkopen",
       "woning-verkopen-vanuit-buitenland",
+      "te-renoveren-huis-verkopen-antwerpen",
     ],
     relatedSituations: [
       "huis-verkopen-bij-erfenis",
@@ -11764,6 +11859,7 @@ export const articles: Article[] = [
       "bod-aanvragen-vrijblijvend-bindend",
       "huis-verkopen-aan-opkoper-verstandig",
       "makelaarscontract-opzeggen-en-zelf-verkopen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
     ],
     relatedSituations: [
       "vastgoedopkoper-antwerpen",
@@ -11883,6 +11979,601 @@ export const articles: Article[] = [
       {
         question: "Wat gebeurt er met de inboedel en de huurwaarborg van onze huurder als het een verhuurd appartement is?",
         answer: "De inboedel verdeelt u onderling of verkoopt u mee; wij kopen met inboedel inbegrepen, wat de discussie beperkt. Is het appartement verhuurd, dan gaat het huurcontract met de huurwaarborg over op de koper en blijft de huurder zitten; de verdeling van de opbrengst tussen u beiden verandert daar niet door.",
+      },
+    ],
+  },
+  {
+    slug: "huis-met-vochtproblemen-of-huiszwam-verkopen",
+    title: "Een huis met vochtproblemen, schimmel of huiszwam verkopen: wat u moet melden en wat het met uw prijs doet",
+    metaTitle: "Huis met vochtproblemen of huiszwam verkopen: uw opties",
+    metaDescription:
+      "Mag u een huis met vocht, schimmel of huiszwam verkopen? Ja. Wat u moet melden, wanneer de as-is-clausule u beschermt en wat herstellen kost.",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    intro:
+      "Ja, u mag een huis met vochtproblemen, schimmel of zelfs huiszwam verkopen zonder eerst te herstellen. Er bestaat geen verkoopverbod en geen verplichte vochtkeuring. Wat wel geldt: u moet de koper vertellen wat u weet. Een clausule dat het pand verkocht wordt in de staat waarin het zich bevindt, beschermt u tegen gebreken die u niet kende, maar niet tegen een vochtprobleem dat u kende en verzweeg of overschilderde. De koper trekt de herstelkost en een risicomarge van zijn bod af, en die marge wordt kleiner naarmate de oorzaak duidelijker is. In dit artikel leest u welke soorten vocht er zijn, wat u moet melden, wat herstellen kost en wanneer verkopen zoals het is de betere keuze is.",
+    sections: [
+      {
+        heading: "Vier soorten vocht, vier verschillende gesprekken met een koper",
+        body: "Vocht is geen diagnose maar een symptoom. Een koper die een natte plek ziet, wil maar één ding weten: waar komt het water vandaan, en is dat met één ingreep op te lossen? Hoe duidelijker het antwoord, hoe kleiner de aftrek op de prijs. De vier klassieke oorzaken vragen elk een andere aanpak en wekken bij kopers een ander niveau van wantrouwen.\n\nIn de vooroorlogse rijhuizen van Borgerhout, Berchem, Antwerpen-Noord en het Kiel is **opstijgend vocht** bijna de norm: die woningen staan op strokenfunderingen zonder waterkering, zodat grondwater in de muur omhoog trekt. In naoorlogse woningen in Deurne, Merksem en Wilrijk zien wij vaker **condensatie en schimmel** door enkel glas, koudebruggen en te weinig ventilatie. Dat onderscheid telt, want het eerste is een bouwkundig gegeven en het tweede vaak een gevolg van hoe het huis bewoond en verlucht werd.",
+        table: {
+          headers: ["Soort vocht", "Hoe u het herkent", "Wat een koper ervan denkt", "Gangbare aanpak"],
+          rows: [
+            ["Opstijgend vocht", "Vochtrand onderaan de muur, afbladderende verf, zoutuitbloei", "Bekend en begrensd probleem, goed te ramen", "Muur injecteren of onderkappen, daarna laten drogen en herpleisteren"],
+            ["Doorslaand vocht", "Natte plekken op buitenmuren na regen", "Vraagt onderzoek van gevel, voegen en aansluitingen", "Voegwerk, gevelherstel, eventueel waterwerende behandeling"],
+            ["Condensatie en schimmel", "Zwarte schimmel in hoeken, achter kasten, in badkamer", "Vaak oplosbaar, maar wijst op slechte isolatie en ventilatie", "Ventilatie, isolatie, koudebruggen wegwerken"],
+            ["Insijpeling in de kelder", "Natte keldermuren of water op de vloer", "Aanvaardbaar zolang de kelder geen leefruimte is", "Kelderbekuiping of waterdichte coating"],
+            ["Lek in dak of leiding", "Plaatselijke kring op plafond of muur", "Verontrustend zolang de bron niet gevonden is", "Bron herstellen, vervolgschade nakijken"],
+          ],
+        },
+      },
+      {
+        heading: "Huiszwam: waarom dit een aparte categorie is",
+        body: "Huiszwam (Serpula lacrymans) is geen schimmel op de muur maar een zwam die hout aantast en afbreekt. Ze ontwikkelt zich in hout dat langdurig vochtig is, in de vakliteratuur wordt een houtvochtgehalte van rond de 20 procent als ondergrens genoemd, en ze kan zich via metselwerk verspreiden naar hout dat verderop ligt. Daardoor is de schade vaak groter dan wat u ziet: een vloerbalk die aan de muur rot, een plint die loskomt, een muffe geur in een afgesloten ruimte.\n\nDe bestrijding bestaat altijd uit drie stappen: de vochtbron wegnemen, het aangetaste hout verwijderen en vervangen, en het omliggende metselwerk behandelen. Wie enkel het zichtbare hout vervangt en de vochtbron laat zitten, ziet de zwam terugkomen.\n\nDrie zaken die verkopers ons vaak vragen:\n\n• **Is er een meldingsplicht aan de gemeente of de overheid?** Wij vonden geen wettelijke bepaling die dat oplegt. Uw informatieplicht tegenover de koper is iets anders, en die geldt wel.\n• **Betaalt de brandverzekering?** Dat hangt van uw polis af. Sommige verzekeraars dekken huiszwam als die het gevolg is van een gedekt schadegeval, zoals een plotse waterschade, soms met een plafond. Andere polissen sluiten het uit. Schade door traag vocht of achterstallig onderhoud is doorgaans niet verzekerd. Lees uw algemene voorwaarden of vraag het uw makelaar in verzekeringen.\n• **Is een huis met huiszwam nog te verkopen?** Ja, maar de groep kopers krimpt sterk. Een particulier met een lening haakt meestal af, omdat niemand hem vooraf kan zeggen hoe ver de aantasting reikt. Een koper die het pand toch tot op de ruwbouw stript, rekent de behandeling gewoon mee in zijn budget.",
+      },
+      {
+        heading: "Wat u als verkoper moet melden",
+        body: "Het nieuwe verbintenissenrecht legt partijen een informatieplicht op tijdens de onderhandelingen. **Artikel 5.16 van het Burgerlijk Wetboek** bepaalt dat partijen elkaar de informatie geven die de wet, de goede trouw en de gebruiken hen opleggen. Een vochtprobleem waarvan u weet dat het de prijs of de beslissing van de koper beïnvloedt, valt daaronder.\n\nWie die informatie bewust achterhoudt, riskeert meer dan een discussie over de prijs. Volgens **artikel 5.35 BW** kan het achterhouden van informatie die u had moeten meedelen een kunstgreep zijn, en dus bedrog uitmaken. Bedrog wordt niet vermoed: de koper moet het opzet bewijzen. Maar een vers geschilderde muur waarachter de vochtmeter uitslaat, of een kast die net voor de natte hoek is geschoven, maakt dat bewijs een stuk eenvoudiger. De koper kan dan de nietigheid van de verkoop en een schadevergoeding vorderen.\n\nPraktisch komt het hierop neer:\n\n• **Meld schriftelijk wat u weet**: waar het vocht zit, sinds wanneer, en wat er al aan gedaan is. Laat het opnemen in het compromis.\n• **Geef facturen en verslagen mee** van eerdere behandelingen, ook als die niet geholpen hebben.\n• **Schilder niet over en verstop niets** in de weken vóór de verkoop. Een zichtbare vochtplek is juridisch veiliger dan een verborgen.\n• **Weet u het niet**, omdat u het huis erfde of er nooit woonde, zeg dan precies dat. Niet weten is geen fout; doen alsof u het weet wel.\n\nEen zichtbaar gebrek speelt bovendien in uw voordeel. Voor gebreken die de koper zelf heeft kunnen zien, moet de verkoper volgens **artikel 1642 van het oud Burgerlijk Wetboek** niet instaan. De vochtrand die bij elk bezoek te zien was, kan de koper u achteraf niet als verborgen gebrek aanrekenen.",
+      },
+      {
+        heading: "De clausule \"in de staat waarin het zich bevindt\": wat ze wel en niet dekt",
+        body: "De vrijwaring voor verborgen gebreken staat vandaag nog in de **artikelen 1641 tot 1649 van het oud Burgerlijk Wetboek**. Bijna elk compromis bevat een beding dat de koper het pand aanvaardt in de staat waarin het zich bevindt, zonder vrijwaring voor verborgen gebreken. Dat beding is geldig, maar het heeft een grens die in de wet zelf staat. Volgens **artikel 1643** staat de verkoper in voor verborgen gebreken, zelfs als hij ze niet kende, tenzij hij voor dat geval bedongen heeft dat hij tot geen vrijwaring gehouden is. Het beding werkt dus alleen voor gebreken die u niet kende.\n\nEen koper die een verborgen gebrek wil inroepen, moet zijn vordering instellen **binnen een korte tijd** (artikel 1648). De wet noemt geen aantal maanden: de rechter beoordeelt het naargelang de aard van het gebrek.\n\n**Wat verandert er op 1 september 2027?** Op die datum treedt Boek 7 van het Burgerlijk Wetboek over de bijzondere contracten in werking, voor overeenkomsten die vanaf dan gesloten worden. Volgens de eerste commentaren van advocatenkantoren gaat het onderscheid tussen zichtbare en verborgen gebreken op in één begrip conformiteit, en maakt de korte tijd plaats voor een kennisgeving binnen een redelijke termijn, met een vrijwaringstermijn van tien jaar vanaf de levering. Tekent u uw compromis vóór 1 september 2027, dan blijven de regels uit dit artikel gelden.",
+        table: {
+          headers: ["Situatie", "Dekt de clausule u?", "Gevolg"],
+          rows: [
+            ["U kende het vochtprobleem niet en de koper kon het niet zien", "Ja", "Geen vrijwaring verschuldigd"],
+            ["Het vocht was zichtbaar bij de bezichtiging", "Niet nodig", "Zichtbaar gebrek, geen vrijwaring (art. 1642)"],
+            ["U kende het probleem en meldde het in het compromis", "Ja", "Koper kocht met kennis van zaken"],
+            ["U kende het probleem en zweeg", "Nee", "Prijs terug of prijsvermindering, plus alle schade (art. 1645)"],
+            ["U werkte het probleem weg vlak voor de verkoop", "Nee", "Mogelijk bedrog: nietigheid en schadevergoeding (art. 5.35)"],
+          ],
+        },
+      },
+      {
+        heading: "Wat herstellen kost: marktindicaties voor 2026",
+        body: "De bedragen hieronder zijn richtprijzen die Belgische offerteplatformen en vochtbestrijders in 2025 en 2026 publiceerden. Het zijn marktindicaties, geen offertes: de dikte van de muur, de bereikbaarheid en de afwerking erna maken een groot verschil.\n\nTwee posten ontbreken bijna altijd in zo'n prijs. De eerste is **de afwerking**: na een injectie moet het oude pleisterwerk eraf en moet de muur drogen voor er opnieuw gepleisterd wordt. Buildwise raadt aan het vochtgehalte van het metselwerk te meten en bij meer dan 4 massaprocent verder te laten drogen. Dat duurt maanden, en in die maanden staat het huis er slechter bij dan voordien. De tweede is **de oorzaak achter de oorzaak**: een lekkende dakgoot, een kapotte afvoer of een opgehoogd terras tegen de gevel. Wie die niet aanpakt, betaalt de behandeling twee keer.\n\nVoor huiszwam noemen wij bewust geen bedrag. De kost hangt volledig af van hoe ver de aantasting in vloeren, balken en muren reikt, en dat weet een aannemer pas na het openmaken.",
+        table: {
+          headers: ["Werk", "Wat het omvat", "Indicatieve vork (2025-2026)"],
+          rows: [
+            ["Injecteren tegen opstijgend vocht", "Boorgaten en vochtwerend product in de muurvoet", "± 80 tot 180 euro per lopende meter"],
+            ["Onderkappen", "Fysieke waterkering in de muur aanbrengen", "± 125 tot 400 euro per lopende meter"],
+            ["Kelderbekuiping", "Waterdichte bekleding van keldermuren en -vloer", "± 4.000 tot 10.000 euro per kelder"],
+            ["Gevel waterwerend behandelen", "Hydrofoberen van een gezonde gevel", "± 8 tot 12 euro per vierkante meter"],
+            ["Huiszwam bestrijden", "Bron wegnemen, hout vervangen, metselwerk behandelen", "Enkel op offerte na diagnose"],
+          ],
+        },
+      },
+      {
+        heading: "Premies: beperkt, en geen reden om vóór de verkoop te herstellen",
+        body: "Vochtbestrijding zit nog in Mijn VerbouwPremie, maar smaller dan veel websites beweren. Sinds 1 juli 2025 bestaat de categorie binnenrenovatie niet meer; vochtwerken vallen onder **voorbereidingswerken voor isolatie**. Volgens vlaanderen.be gaat het om het behandelen van muren tegen optrekkend vocht, het waterdicht maken van ondergrondse muren en de behandeling tegen kelder- of huiszwam, inclusief het vervangen van aangetast hout.\n\nDe voorwaarden zijn streng:\n\n• enkel **eigenaar-bewoners uit inkomenscategorie 3 en 4** en verhuurders aan een woonmaatschappij; de hogere inkomenscategorieën krijgen niets;\n• **50 procent van de factuur, maximaal 2.000 euro** voor categorie 4, en **35 procent, maximaal 1.400 euro** voor categorie 3;\n• de werken moeten door een **aannemer** uitgevoerd zijn; doe-het-zelf, drainage, voegwerk, gevelreiniging en hydrofoberen tellen niet mee.\n\nVoor wie verkoopt, verandert dit weinig aan de rekensom. De premie dekt hoogstens een klein deel van de factuur, en ze is bedoeld voor wie in de woning blijft wonen.",
+      },
+      {
+        heading: "Wanneer vocht een dossier woningkwaliteit wordt",
+        body: "Vocht kan ook een rol spelen in de Vlaamse woningkwaliteitsnormen. Bij een conformiteitsonderzoek deelt de controleur gebreken in drie categorieën in. Vlaanderen.be vat de gevolgen zo samen: een woning met enkele kleine gebreken (categorie I) is niet ongeschikt; een woning met een gebrek van **categorie II** is **ongeschikt**; een woning met een gebrek van **categorie III** is **ongeschikt en onbewoonbaar**. Zeven gebreken van categorie I tellen samen als één gebrek van categorie II.\n\nIn welke categorie vocht terechtkomt, hangt af van de ernst en de omvang. Een beperkte vochtplek is iets anders dan schimmel in elke slaapkamer of een aangetaste draagstructuur. Niet elk vochtig huis is dus ongeschikt.\n\nDeze normen spelen vooral bij verhuur en bewoning. Ze verbieden de verkoop niet, maar een lopende procedure of een besluit van de burgemeester bepaalt wel mee wie het pand wil kopen. Hoe dat werkt, leest u in ons artikel over de verkoop van een ongeschikt of onbewoonbaar verklaarde woning.",
+      },
+      {
+        heading: "Herstellen of verkopen zoals het is: de afweging",
+        body: "Er zijn drie redelijke routes, en één onredelijke.\n\n**1. De oorzaak laten vaststellen en verkopen zoals het is.** Een diagnose door een onafhankelijke deskundige kost weinig in verhouding tot wat ze oplevert: de koper rekent niet langer met het ergste scenario. Dit is voor de meeste verkopers de verstandigste stap.\n\n**2. Een begrensd probleem herstellen.** Een lekkende goot, een gesprongen leiding of een kapotte dakaansluiting herstelt u best wel. De kost is laag, de vervolgschade stopt en het wantrouwen verdwijnt.\n\n**3. Het pand grondig laten aanpakken en houden.** Is het vocht structureel, dan is losse vochtbestrijding zelden zinvol: ze hoort thuis in een totaalrenovatie, waarin droogmaken de eerste stap is, vóór isolatie, technieken en afwerking. Wie zijn pand wil houden, kan daarvoor in Antwerpen terecht bij **BERA PROJECTS**, dat totaalrenovaties uitvoert en uitgeleefde panden weer volledig nieuw leven inblaast.\n\n**Wat u niet doet: cosmetisch wegwerken.** Overschilderen met isolerende verf, een voorzetwand voor een natte muur of een nieuwe laminaatvloer over een rotte balklaag kost geld, lost niets op en zet u juridisch in de slechtst mogelijke positie.\n\nDe vuistregel: herstel wat de schade doet toenemen, laat vaststellen wat onduidelijk is, en begin niet aan structurele vochtwerken als u toch verkoopt. De koper die het pand grondig renoveert, doet die werken opnieuw op zijn manier.",
+      },
+      {
+        heading: "Zo werkt het bij wijkopenpanden.be",
+        body: "Vocht is voor ons geen reden om af te haken, wel een post in de berekening. Vooroorlogse rijhuizen met opstijgend vocht en natte kelders zijn in Antwerpen het pand dat wij het vaakst kopen.\n\n• U krijgt **binnen 2 uur een reactie** en na één plaatsbezoek een **schriftelijk bod**, met de posten die wij voor vocht en herstel inrekenen. U ziet dus wat het probleem u kost, in plaats van een vage korting.\n• Wij kopen in de **huidige staat**. Geen behandeling vooraf, geen droogtijd, geen schilderwerk, en de inboedel mag blijven staan.\n• U meldt wat u weet, wij onderzoeken de rest zelf. Wij kopen om te renoveren en rekenen op gebreken: het compromis bevat de clausule dat u verkoopt in de staat waarin het pand zich bevindt.\n• Wij kopen **met eigen middelen**, dus zonder voorwaarde van een lening die op een vochtverslag kan stranden. De akte volgt doorgaans binnen 2 tot 3 maanden, bij de notaris van uw keuze, zonder commissie.\n\nNa de aankoop wordt het pand niet opgelapt maar grondig aangepakt. De totaalrenovatie gebeurt door **BERA PROJECTS**: eerst droog en gezond, daarna geïsoleerd en afgewerkt, zodat een woning waar niemand nog in wilde wonen opnieuw tientallen jaren meekan.\n\nEerlijk advies hoort erbij. Gaat het om één begrensd, gediagnosticeerd probleem in een verder gezonde woning op een gewilde ligging, dan brengt de klassieke markt meestal meer op. Onze meerwaarde ligt bij het pand waar vocht één van meerdere problemen is, of waar niemand kan zeggen hoe ver de schade reikt.",
+      },
+    ],
+    relatedArticles: [
+      "verborgen-gebreken-woning-verkoop-belgie",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+      "pand-in-slechte-staat-verkopen",
+      "ongeschikt-onbewoonbaar-verklaarde-woning-verkopen",
+      "renovatiekosten-oud-pand-berekenen",
+      "renoveren-of-verkopen-oud-pand",
+      "oud-gebouw-te-renoveren-pand-verkopen",
+      "overstromingsgevoelige-woning-verkopen",
+      "keuringen-bij-verkoop-woning",
+    ],
+    relatedSituations: [
+      "opknappand-verkopen",
+      "huis-snel-verkopen",
+      "rijhuis-snel-verkopen",
+      "huis-verkopen-bij-erfenis",
+      "schatting-pand",
+    ],
+    faqs: [
+      {
+        question: "Mag ik een huis met vochtproblemen verkopen zonder ze te herstellen?",
+        answer: "Ja. Er is geen verkoopverbod en geen verplichte vochtkeuring. U moet de koper wel vertellen wat u over het probleem weet, bij voorkeur schriftelijk in het compromis. De koper rekent de herstelkost en een risicomarge door in zijn bod; die marge is kleiner als de oorzaak vaststaat.",
+      },
+      {
+        question: "Moet ik huiszwam melden aan de koper?",
+        answer: "Ja, als u ervan weet. Tijdens de onderhandelingen geldt een informatieplicht (artikel 5.16 BW), en wie een gekend gebrek bewust achterhoudt, riskeert dat de koper bedrog inroept (artikel 5.35 BW). Een wettelijke meldingsplicht aan de gemeente of een andere overheid vonden wij niet.",
+      },
+      {
+        question: "Beschermt de clausule 'in de staat waarin het zich bevindt' mij tegen een klacht over vocht?",
+        answer: "Enkel voor gebreken die u niet kende. Volgens artikel 1643 van het oud Burgerlijk Wetboek kan de verkoper zich niet van vrijwaring ontdoen voor verborgen gebreken die hij kende. Meldt u het vochtprobleem in het compromis, dan koopt de koper met kennis van zaken en staat u het sterkst.",
+      },
+      {
+        question: "Betaalt mijn brandverzekering de schade door huiszwam of opstijgend vocht?",
+        answer: "Dat hangt van uw polis af. Sommige verzekeraars dekken huiszwam als die volgt uit een gedekt schadegeval zoals een plotse waterschade, soms tot een maximumbedrag; andere sluiten het uit. Schade door traag vocht, zoals opstijgend vocht of condensatie, is doorgaans niet verzekerd. Kijk uw algemene voorwaarden na.",
+      },
+      {
+        question: "Loont het om de muren te laten injecteren vóór ik verkoop?",
+        answer: "Meestal niet. Na een injectie moet het pleisterwerk eraf en moet de muur maanden drogen voor er afgewerkt kan worden, zodat het huis er tijdelijk slechter bij staat. Een koper die grondig renoveert, doet de werken bovendien opnieuw op zijn manier. Een diagnose laten opmaken en een lek of kapotte goot herstellen loont wel.",
+      },
+      {
+        question: "Koopt wijkopenpanden.be een huis met vocht of huiszwam?",
+        answer: "Ja. Wij kopen in de regio Antwerpen in de huidige staat, zonder behandeling vooraf en met eigen middelen. Vocht en huiszwam worden een post in ons schriftelijk bod, geen reden om af te haken. Na de aankoop krijgt het pand een totaalrenovatie door BERA PROJECTS.",
+      },
+    ],
+  },
+  {
+    slug: "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
+    title: "Een huis met scheuren, verzakking of stabiliteitsproblemen verkopen: wat het betekent voor uw prijs en uw aansprakelijkheid",
+    metaTitle: "Huis met scheuren of stabiliteitsproblemen verkopen",
+    metaDescription:
+      "Scheuren of verzakking in uw woning en toch verkopen? Wat u meldt, wat verzekering en aannemer nog dekken, en waarom een stabiliteitsstudie loont.",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    intro:
+      "Een huis met scheuren of een verzakking mag u gewoon verkopen, ook zonder herstelling. De prijs hangt minder af van de scheur zelf dan van de vraag of iemand kan zeggen wat de oorzaak is en of de beweging gestopt is. Zolang dat onduidelijk blijft, rekenen kopers met het slechtste scenario en haken kandidaten met een lening vaak af. Drie dingen bepalen daarom uw positie: een diagnose door een stabiliteitsingenieur, de vraag of een verzekeraar, aannemer of buur voor de schade moet opdraaien, en een eerlijke melding in het compromis. In dit artikel leest u hoe u een onschuldige scheur van een structureel probleem onderscheidt, wie mogelijk meebetaalt en wanneer verkopen zoals het is de verstandigste keuze is.",
+    sections: [
+      {
+        heading: "Niet elke scheur is een stabiliteitsprobleem",
+        body: "Bijna elk oud huis heeft scheuren. De meeste zijn het gevolg van krimp in pleisterwerk, van temperatuurverschillen of van een zetting die decennia geleden tot stilstand kwam. Een kleine minderheid wijst op een gebouw dat nog beweegt: een fundering die ongelijk zakt, een latei die het begeeft, een dragende muur die ooit zonder berekening werd doorbroken.\n\nDe tabel geeft de vuistregels uit de praktijk. Het zijn geen normen en ze vervangen geen onderzoek: alleen een stabiliteitsingenieur kan beoordelen hoe ernstig een scheur is. Maar ze helpen u inschatten hoe een koper naar uw woning kijkt.\n\nIn Antwerpen zien wij twee patronen vaak terugkomen. Vooroorlogse rijhuizen op ondiepe strokenfunderingen vertonen zettingsscheuren op de overgang tussen hoofdgebouw en latere achterbouw, omdat die twee delen anders gefundeerd zijn. En in rijen waar een buurpand gesloopt en vervangen werd, verschijnen scheuren in de gemene muur of in de gevel langs de kant van de werf.",
+        table: {
+          headers: ["Wat u ziet", "Mogelijke oorzaak", "Hoe een koper het leest"],
+          rows: [
+            ["Haarscheurtjes in pleisterwerk of op naden van gipsplaten", "Krimp, veroudering van de afwerking", "Cosmetisch, geen aftrek"],
+            ["Fijne scheur boven deur of raam, al jaren even breed", "Oude zetting, beperkte doorbuiging van een latei", "Aandachtspunt, zelden een breekpunt"],
+            ["Trapvormige scheur door de voegen van de gevel", "Ongelijke zetting van de fundering", "Onderzoek nodig voor hij biedt"],
+            ["Scheur van enkele millimeters die door de hele muur gaat", "Structurele beweging", "Ernstig tot een ingenieur het tegendeel zegt"],
+            ["Scheur die breder wordt, klemmende deuren en ramen", "Beweging die nog aan de gang is", "Slechtste scenario, hoge risicomarge"],
+            ["Scheuren langs de kant van een bouwwerf bij de buren", "Afbraak, uitgraving of bemaling naast uw pand", "Vraagt of de schade verhaald kan worden"],
+          ],
+        },
+      },
+      {
+        heading: "De stabiliteitsstudie: de goedkoopste manier om uw prijs te beschermen",
+        body: "Een koper die een scheur ziet, kan niet beoordelen of het om 3.000 of om 60.000 euro herstel gaat. Hij trekt dus het hoogste bedrag af, of hij biedt niet. Een verslag van een stabiliteitsingenieur verandert dat gesprek: het benoemt de oorzaak, zegt of de beweging gestabiliseerd is en beschrijft welk herstel nodig is.\n\nOp Belgische offerteplatformen wordt voor een stabiliteitsstudie een richtprijs van gemiddeld 1.000 tot 2.000 euro genoemd, afhankelijk van de omvang van de opdracht. Voor het herstel zelf bestaan geen bruikbare richtprijzen: scheurherstel, muurankers, onderschoeien of funderingsversterking zijn maatwerk dat pas na de diagnose geraamd kan worden. Wie u zonder onderzoek een prijs per meter noemt, gokt.\n\nIs er twijfel of de beweging nog loopt, dan laat de ingenieur de scheuren enkele maanden opvolgen met meetpunten. Dat kost tijd, en die tijd hebt u niet altijd. Bij een erfenis of een leegstaand pand is dat vaak het moment waarop verkopen zoals het is op tafel komt.",
+      },
+      {
+        heading: "Wie betaalt er mogelijk mee? Verzekeraar, aannemer of buur",
+        body: "Voor u de schade volledig in uw prijs laat verrekenen, loont het om na te gaan of iemand anders er geheel of gedeeltelijk voor moet instaan. Er zijn drie pistes.\n\n**1. De brandverzekering, bij scheuren door droogte.** De waarborg natuurrampen in uw brandverzekering dekt aardverschuiving en grondverzakking. Een wet van 29 oktober 2021 legt die begrippen uit zodat ook het inkrimpen van de bodem door droogte eronder valt, wat vooral speelt op kleigrond. Verzekeraars vochten die wet aan, maar het Grondwettelijk Hof verwierp hun beroep op 1 juni 2023 (arrest 86/2023). Automatisch is de dekking niet: de expert moet vaststellen dat de droogte de oorzaak is, en dat wordt geregeld betwist, bijvoorbeeld als er ook een grote boom vlak bij de gevel staat.\n\n**2. De aannemer en de architect, bij werken van minder dan tien jaar oud.** Voor ernstige gebreken die de stevigheid van het gebouw aantasten, zijn aannemer en architect tien jaar aansprakelijk (vandaag nog de artikelen 1792 en 2270 van het oud Burgerlijk Wetboek). Sinds 1 juli 2018 moet die aansprakelijkheid voor woningen verplicht verzekerd zijn, voor gebreken die de stabiliteit van de gesloten ruwbouw in gevaar brengen. Volgens de rechtsleer gaat de vordering mee over naar de koper; laat dat uitdrukkelijk in het compromis en de akte opnemen en geef facturen, plannen en het verzekeringsattest mee.\n\n**3. De buur, bij schade door zijn werken.** Ontstonden de scheuren door een afbraak, een uitgraving of een bemaling op het perceel naast u, dan kunt u de buur aanspreken zonder dat u een fout moet bewijzen. **Artikel 3.101 van het Burgerlijk Wetboek** regelt de bovenmatige burenhinder: wie het evenwicht tussen de eigendommen verbreekt, moet het herstellen of vergoeden. De vrederechter is bevoegd. Een plaatsbeschrijving van vóór de werken is geen wettelijke plicht, maar ze is veruit uw sterkste bewijs.\n\nLoopt er zo'n dossier, meld het dan aan de koper en spreek in het compromis af wie de vordering voortzet en wie de vergoeding ontvangt. Een lopende schaderegeling is een troef als ze goed gedocumenteerd is, en een struikelblok als ze verzwegen wordt.",
+        table: {
+          headers: ["Oorzaak van de schade", "Wie u aanspreekt", "Waar het vaak op vastloopt"],
+          rows: [
+            ["Krimp van de bodem door droogte", "Uw brandverzekeraar, waarborg natuurrampen", "Discussie over het oorzakelijk verband"],
+            ["Fout in werken van minder dan tien jaar oud", "Aannemer en architect", "Aannemer failliet of geen verzekeringsattest"],
+            ["Sloop, uitgraving of bemaling bij de buren", "De buur, via artikel 3.101 BW", "Geen plaatsbeschrijving van vóór de werken"],
+            ["Ouderdom, oude zetting, gebrek aan onderhoud", "Niemand", "De kost wordt volledig in de prijs verrekend"],
+          ],
+        },
+      },
+      {
+        heading: "Wat u meldt, en waarom overpleisteren het slechtste idee is",
+        body: "Zichtbare scheuren zijn juridisch het kleinste probleem. Voor gebreken die de koper zelf heeft kunnen zien, moet de verkoper niet instaan (artikel 1642 van het oud Burgerlijk Wetboek). De scheur in de gevel die bij elk bezoek te zien was, kan de koper u later niet als verborgen gebrek aanrekenen.\n\nHet risico zit bij wat verstopt werd. Tijdens de onderhandelingen geldt een informatieplicht (**artikel 5.16 BW**), en het bewust achterhouden van informatie die u had moeten geven, kan bedrog uitmaken (**artikel 5.35 BW**). De clausule dat het pand verkocht wordt in de staat waarin het zich bevindt, beschermt u volgens artikel 1643 van het oud Burgerlijk Wetboek alleen tegen gebreken die u niet kende.\n\nDaaruit volgen vier praktische regels:\n\n• **Pleister of schilder scheuren niet weg** in de maanden vóór de verkoop. Een verse herstelling zonder uitleg is precies wat een koper later als kunstgreep zal voorstellen.\n• **Meld schriftelijk wat u weet**: sinds wanneer de scheuren er zijn, of ze evolueren en welke onderzoeken er gebeurd zijn.\n• **Voeg het verslag van de ingenieur toe** aan het compromis, ook als de conclusie ongunstig is. Een koper die met kennis van zaken kocht, kan niet terugkomen.\n• **Meld lopende dossiers** met verzekeraar, aannemer of buur.\n\nVoor compromissen vanaf **1 september 2027** wijzigt het kader. Dan treedt Boek 7 van het Burgerlijk Wetboek in werking, dat de regels over koop en gebreken herschrijft. Tot dan gelden de regels uit dit artikel.",
+      },
+      {
+        heading: "Herstellen: sinds 5 september 2026 altijd met een architect",
+        body: "Wie stabiliteitswerken overweegt, botst op regels die in 2026 twee keer wijzigden. Veel websites geven nog de oude toestand weer.\n\n• **Sinds 1 maart 2026** zijn binnenverbouwingen in Vlaanderen in beginsel vrijgesteld van een omgevingsvergunning, ook wanneer ze stabiliteitswerken omvatten. De oude regel dat elk stabiliteitswerk een vergunning vraagt, klopt dus niet meer.\n• **Sinds 5 september 2026** geldt die vrijstelling bij stabiliteitswerken alleen nog als u een architect aanstelt voor het ontwerp en de controle van de werken.\n\nDe korte versie: raakt u aan dragende muren, balken of funderingen, dan hebt u een architect nodig, met of zonder vergunning. Gemeenten kunnen bovendien strengere regels hebben, en of een funderingsherstel in uw geval onder de vrijstelling valt, vraagt u best na bij de gemeente of uw architect.\n\nEén gevolg wordt vaak over het hoofd gezien. De wettelijke verzekeringsplicht voor de tienjarige aansprakelijkheid is gekoppeld aan vergunningsplichtige werken. Voor vergunningsvrije stabiliteitswerken is er volgens juristen voorlopig geen wettelijke verzekeringsplicht. Vraag uw aannemer en architect dus uitdrukkelijk naar hun verzekering, en bewaar het attest: de volgende koper zal ernaar vragen.",
+      },
+      {
+        heading: "Als de gemeente tussenkomt: onbewoonbaarverklaring bij instortingsgevaar",
+        body: "Bij acuut gevaar kan de burgemeester een woning onbewoonbaar verklaren op grond van artikel 135 van de Nieuwe Gemeentewet. Dat spoor bestaat naast de Vlaamse procedure voor ongeschikte en onbewoonbare woningen uit de Vlaamse Codex Wonen. In beide gevallen komt de woning op de Vlaamse inventaris terecht.\n\nDe gevolgen volgens vlaanderen.be:\n\n• de woning **mag niet verhuurd of te huur aangeboden** worden; dat is strafbaar;\n• er geldt een **heffing**, Vlaams of gemeentelijk, zolang de woning op de inventaris staat;\n• de kosten van herhuisvesting van bewoners kunnen op de eigenaar verhaald worden;\n• **verkopen mag**. Binnen 30 dagen na de akte moet de overdracht gemeld worden aan de inventarisbeheerder, waarna de koper de belastingplichtige wordt.\n\nEen onbewoonbaarverklaring maakt een verkoop dus niet onmogelijk, maar wel dringend: elke maand dat het pand op de inventaris blijft, kost geld. De volledige procedure leest u in ons artikel over de verkoop van een ongeschikt of onbewoonbaar verklaarde woning.",
+      },
+      {
+        heading: "Waarom dit soort pand moeilijk verkoopt op de klassieke markt",
+        body: "Een particuliere koper koopt met een lening. Zijn bank laat het pand schatten en beslist vrij hoeveel ze wil financieren. Een harde regel dat banken panden met stabiliteitsproblemen weigeren, bestaat niet, maar een ernstig gebrek drukt de schatting en dus het bedrag dat de koper kan lenen. Het renovatiebudget moet hij dan uit eigen middelen halen, en precies dat hebben de meeste kopers niet.\n\nDaar komt de onzekerheid bij. Een koper kan een keuken of een dak ramen. Een fundering niet. Zonder verslag van een ingenieur vraagt hij een opschortende voorwaarde van onderzoek, een lange optie of een forse korting, en vaak alle drie. Veel verkopen van zulke panden springen dan ook af tussen het bod en het compromis.\n\nWie zo'n pand wil verkopen, heeft daarom een koper nodig die het risico zelf kan beoordelen en dragen: iemand die niet afhankelijk is van een bankschatting en die de herstelling als onderdeel van een groter renovatieplan ziet.",
+      },
+      {
+        heading: "Herstellen of verkopen zoals het is",
+        body: "De afweging hangt af van drie vragen.\n\n**Is de oorzaak bekend en de beweging gestopt?** Dan is de schade begrensd. Met het verslag van de ingenieur erbij kunt u op de klassieke markt verkopen, met een aftrek die in verhouding staat tot het werkelijke herstel.\n\n**Kan iemand anders betalen?** Loopt er een dossier bij de verzekeraar, de aannemer of de buur, wacht dan niet noodzakelijk op de afloop. U kunt verkopen en de vordering of de vergoeding in het compromis regelen.\n\n**Wilt u het pand houden?** Structureel herstel staat zelden op zichzelf. Wie funderingen of draagmuren aanpakt, breekt vloeren, pleisterwerk en leidingen open, en doet dat het best binnen een totaalrenovatie waarin stabiliteit de eerste stap is. In Antwerpen voert **BERA PROJECTS** zulke totaalrenovaties uit: panden die structureel aan het eind van hun krachten zijn, krijgen er een nieuw skelet, nieuwe technieken en een nieuwe afwerking, en daarmee weer een volledig nieuw leven.\n\nWat zelden loont, is een structurele herstelling uitvoeren met de bedoeling daarna te verkopen. U draagt de kost, de vertraging en het risico van meerwerk, terwijl de koper die grondig renoveert toch alles openlegt.",
+      },
+      {
+        heading: "Zo werkt het bij wijkopenpanden.be",
+        body: "Wij kopen panden met scheuren, verzakkingen en stabiliteitsproblemen in de regio Antwerpen, omdat wij het risico zelf kunnen inschatten.\n\n• U krijgt **binnen 2 uur een reactie** en na één plaatsbezoek een **schriftelijk bod**. Bij twijfel over de structuur nemen wij zelf een stabiliteitsingenieur mee; u hoeft geen studie te bestellen.\n• Wij kopen in de **huidige staat** en **met eigen middelen**: geen bankschatting, geen voorwaarde van financiering, geen maandenlange optie.\n• Lopende dossiers met een verzekeraar, aannemer of buur bekijken wij samen met u en de notaris, zodat in het compromis duidelijk staat wie wat voortzet.\n• Geen commissie, de notaris van uw keuze, en een akte doorgaans binnen 2 tot 3 maanden.\n\nNa de aankoop wordt de structuur niet opgelapt maar hersteld. De totaalrenovatie gebeurt door **BERA PROJECTS**, dat het pand van fundering tot dak aanpakt en het opnieuw bewoonbaar maakt voor de volgende decennia.\n\nEn zoals altijd het eerlijke advies: is uw scheur volgens een ingenieur oud en stabiel, en is de woning verder in orde, dan hebt u ons niet nodig. Verkoop dan met het verslag erbij op de klassieke markt.",
+      },
+    ],
+    relatedArticles: [
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "verborgen-gebreken-woning-verkoop-belgie",
+      "ongeschikt-onbewoonbaar-verklaarde-woning-verkopen",
+      "gemene-muur-en-muurovername-bij-verkoop-woning",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+      "pand-in-slechte-staat-verkopen",
+      "onafgewerkte-verbouwing-of-bouwwerf-verkopen",
+      "huis-verkopen-na-brand-of-schade",
+      "renovatiekosten-oud-pand-berekenen",
+      "koper-krijgt-lening-niet-rond-opschortende-voorwaarde",
+    ],
+    relatedSituations: [
+      "opknappand-verkopen",
+      "pand-snel-verkopen",
+      "huis-snel-verkopen",
+      "rijhuis-snel-verkopen",
+      "schatting-pand",
+    ],
+    faqs: [
+      {
+        question: "Mag ik een huis met scheuren of een verzakking verkopen?",
+        answer: "Ja. Er is geen verkoopverbod, ook niet als de woning onbewoonbaar verklaard is. U moet de koper wel melden wat u over de scheuren weet. De prijs hangt vooral af van de vraag of de oorzaak bekend is en of de beweging gestopt is; een verslag van een stabiliteitsingenieur maakt daarin het verschil.",
+      },
+      {
+        question: "Hoe weet ik of een scheur ernstig is?",
+        answer: "Haarscheurtjes in pleisterwerk zijn meestal onschuldig. Trapvormige scheuren door de voegen, scheuren van enkele millimeters die door de hele muur gaan, scheuren die breder worden en deuren of ramen die klemmen, wijzen op mogelijke structurele beweging. Dat zijn vuistregels: alleen een stabiliteitsingenieur kan de ernst beoordelen.",
+      },
+      {
+        question: "Dekt de brandverzekering scheuren door droogte?",
+        answer: "In principe wel. Een wet van 29 oktober 2021 bepaalt dat de waarborg natuurrampen ook geldt voor het inkrimpen van de bodem door droogte, en het Grondwettelijk Hof verwierp op 1 juni 2023 het beroep van de verzekeraars daartegen. De verzekeraar moet wel aanvaarden dat de droogte de oorzaak is, en daarover ontstaat geregeld discussie.",
+      },
+      {
+        question: "Moet ik de scheuren laten herstellen vóór ik verkoop?",
+        answer: "Nee, en structureel herstel vóór een verkoop loont zelden: u draagt de kost, de vertraging en het risico van meerwerk. Een stabiliteitsstudie laten opmaken loont meestal wel, omdat de koper dan niet langer met het slechtste scenario rekent. Scheuren wegpleisteren zonder het te melden is het slechtste wat u kunt doen.",
+      },
+      {
+        question: "Heb ik een vergunning of een architect nodig voor stabiliteitswerken?",
+        answer: "Sinds 1 maart 2026 zijn binnenverbouwingen met stabiliteitswerken in Vlaanderen in beginsel vrijgesteld van vergunning, maar sinds 5 september 2026 geldt die vrijstelling alleen als u een architect aanstelt voor ontwerp en controle. Een architect hebt u dus altijd nodig. Vraag bij de gemeente na of er lokaal strengere regels gelden.",
+      },
+      {
+        question: "De scheuren komen door werken bij de buren. Kan ik toch verkopen?",
+        answer: "Ja. U kunt de buur aanspreken op grond van de bovenmatige burenhinder (artikel 3.101 BW), zonder een fout te moeten bewijzen, en intussen verkopen. Meld het dossier aan de koper en leg in het compromis vast wie de vordering voortzet en wie de vergoeding krijgt.",
+      },
+    ],
+  },
+  {
+    slug: "te-renoveren-huis-verkopen-antwerpen",
+    title: "Een te renoveren huis verkopen in Antwerpen: wat het opbrengt per woningtype en wie het koopt",
+    metaTitle: "Te renoveren huis verkopen in Antwerpen: prijs en kopers",
+    metaDescription:
+      "Wat brengt een te renoveren huis in Antwerpen op? De rekensom per woningtype, wat label F met de prijs doet, de bouwcode en wie zulke panden koopt.",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    intro:
+      "Een te renoveren huis in Antwerpen brengt op wat het na renovatie waard is, verminderd met de renovatiekost, de bijkomende kosten en bij een professionele koper ook zijn marge. Dat verklaart waarom twee buren met hetzelfde rijhuis een heel ander bod kunnen krijgen: de straat bepaalt de eindwaarde, het bouwjaar bepaalt de werken. Ter oriëntatie: volgens de notarisbarometer van Fednot kostte een huis met EPC-label F in 2025 gemiddeld 272.829 euro, tegenover 498.667 euro voor een huis met label A. In dit artikel leest u hoe de rekensom werkt voor de vier typische Antwerpse renovatiepanden, wat de bouwcode en de renovatieplicht met uw prijs doen, wie zulke panden koopt en wat wachten kost.",
+    sections: [
+      {
+        heading: "De rekensom achter elk bod op een renovatiepand",
+        body: "Bij een instapklare woning vergelijkt een koper met wat gelijkaardige huizen in de buurt opbrachten. Bij een renovatiepand rekent hij achterstevoren: wat is het huis waard als het klaar is, en wat kost het om het zover te krijgen? Wat overblijft, is zijn bod.\n\nHet voorbeeld hieronder is een **cijfervoorbeeld, geen bod en geen marktprijs**: een naoorlogse rijwoning van 140 vierkante meter met label F, die na een totaalrenovatie 420.000 euro waard zou zijn. De bedragen dienen om de logica te tonen, en die logica is in elk district dezelfde.\n\nTwee dingen vallen op. Een particuliere koper die er zelf gaat wonen, rekent geen marge en kan op papier dus meer bieden. Maar hij moet de volledige renovatie bovenop zijn lening financieren, en precies daar strandt hij vaak: de bank leent op de waarde van vandaag, niet op die van over twee jaar. Een professionele koper rekent wel een marge, maar renoveert goedkoper omdat hij met een vaste ploeg en vaste leveranciers werkt, en hij koopt zonder voorwaarde van financiering.\n\nHoe u die rekensom post per post zelf maakt, leest u in onze artikels over de renovatiekosten van een oud pand en over de residuele waarde van een te renoveren gebouw.",
+        table: {
+          headers: ["Post", "Particuliere koper", "Professionele koper"],
+          rows: [
+            ["Waarde na totaalrenovatie", "420.000 euro", "420.000 euro"],
+            ["Renovatiekost", "− 175.000 euro", "− 155.000 euro"],
+            ["Studies, erelonen en onvoorzien", "− 20.000 euro", "− 20.000 euro"],
+            ["Aankoop-, financierings- en aanhoudkosten", "− 10.000 euro", "− 22.000 euro"],
+            ["Marge en risico", "geen (eigen woning)", "− 30.000 euro"],
+            ["Wat hij kan bieden", "± 215.000 euro", "± 193.000 euro"],
+            ["Voorwaarde van financiering", "bijna altijd", "geen"],
+          ],
+        },
+      },
+      {
+        heading: "De vier Antwerpse renovatiepanden",
+        body: "Antwerpen heeft een oud woningbestand, en elk district heeft zijn eigen type. In Borgerhout dateert 46 procent van de woningen van vóór 1946, in Berchem 45 procent. In Deurne is 43 procent gebouwd tussen 1946 en 1970, in Merksem 41 procent en in Wilrijk 40 procent (AlleCijfers.be op basis van Statbel, referentiejaar 2024). Die bouwperiode voorspelt vrij nauwkeurig welke werken een koper inrekent.",
+        table: {
+          headers: ["Type", "Waar u het vindt", "Wat een koper inrekent", "Wie het meestal koopt"],
+          rows: [
+            ["Vooroorlogs rijhuis, 4 tot 7 meter breed", "Borgerhout, Berchem, Antwerpen-Noord, Kiel, Deurne-Noord", "Opstijgend vocht, elektriciteit, dak, achterbouw zonder vergunning", "Jonge kopers en professionele kopers"],
+            ["Naoorlogse gezinswoning of bel-etage", "Deurne, Merksem, Wilrijk, Hoboken, Ekeren", "Enkel glas, geen isolatie, stookolietank, asbest, verouderde indeling", "Gezinnen, vaak na een erfenis verkocht"],
+            ["Burgerwoning of herenhuis", "Zurenborg, Zuid, Oud-Berchem, Stadspark", "Leien dak, houten schrijnwerk, erfgoedregels, hoge afwerkingskost", "Kapitaalkrachtige particulieren, soms investeerders"],
+            ["Opgedeeld pand met huurders", "Antwerpen-Noord, Borgerhout, stationsbuurten", "Vergunningstoestand, busnummers, woningkwaliteit per unit", "Investeerders en professionele kopers"],
+          ],
+        },
+      },
+      {
+        heading: "Wat een slecht energielabel met de prijs doet",
+        body: "De notarissen publiceren sinds enkele jaren prijzen per EPC-label. In de jaarbarometer over 2025 noemt Fednot voor een huis met label A een gemiddelde prijs van 498.667 euro, en voor een huis met label F 272.829 euro. Voor appartementen is dat 346.287 euro tegenover 203.488 euro.\n\nLees die cijfers correct. Het zijn **ruwe gemiddelden**: huizen met label F zijn doorgaans ook ouder, kleiner en minder goed gelegen dan huizen met label A. Het verschil is dus niet de prijs van het label alleen. Wat de cijfers wel tonen, is dat de markt energieprestatie zwaar laat doorwegen, en dat kopers de renovatie niet onderschatten.\n\nDaar komt de **renovatieplicht** bij. Wie in Vlaanderen een woning met label E of F koopt, moet ze renoveren tot label D of beter. Volgens vlaanderen.be is de termijn verlengd van vijf naar **zes jaar**, te rekenen vanaf de notariële akte, en geldt dat ook voor lopende dossiers. Wie de plicht niet nakomt, riskeert een boete van 500 tot 5.000 euro per wooneenheid, en de boete heft de verplichting niet op. Het verdere verstrengingspad dat vanaf 2028 gepland was, wordt volgens de Vlaamse overheid afgeschaft.\n\nDie plicht rust op de koper, niet op u. U mag verkopen zoals het huis er vandaag bij staat. Maar elke koper weet dat hij binnen zes jaar moet investeren, en hij trekt dat bedrag van zijn bod af.",
+      },
+      {
+        heading: "De Antwerpse bouwcode: reken niet op opdelen",
+        body: "Veel eigenaars van een groot rijhuis of herenhuis hopen op een ontwikkelaarsprijs: het pand wordt opgedeeld in appartementen en is dus meer waard. In Antwerpen klopt die redenering zelden.\n\n**Artikel 23 van de bouwcode** beschermt eengezinswoningen. Een eengezinswoning met een bruto vloeroppervlakte van maximaal **350 vierkante meter** mag niet worden omgevormd tot een meergezinsgebouw. Is het pand groter, dan kan opdelen alleen als er minstens één zelfstandige woning overblijft met een netto vloeroppervlakte van minstens **130 vierkante meter** en een aansluitende buitenruimte van minstens **15 vierkante meter**. Los daarvan is het wijzigen van het aantal woongelegenheden in heel Vlaanderen vergunningsplichtig.\n\nVoor uw prijs betekent dat:\n\n• het gewone Antwerpse rijhuis wordt gewaardeerd als **eengezinswoning**, niet als ontwikkelingsproject;\n• een pand dat ooit **zonder vergunning** werd opgedeeld, is niet automatisch meer waard: de koper rekent het risico van regularisatie of terugbouw in;\n• wie u een hoger bod belooft op basis van een opdeling, moet kunnen uitleggen hoe die vergund raakt.\n\nVoor de renovatie zelf is het kader in 2026 soepeler geworden. Binnenverbouwingen zijn in Vlaanderen in beginsel vrijgesteld van vergunning, sinds 1 maart 2026 ook wanneer er stabiliteitswerken bij komen kijken. Sinds 5 september 2026 geldt die vrijstelling bij stabiliteitswerken alleen als er een architect is aangesteld. Wijzigingen aan de gevel, aan het volume of aan de functie blijven een zaak voor de vergunning, en de bouwcode kan strenger zijn dan de Vlaamse regels.",
+      },
+      {
+        heading: "Wie koopt een te renoveren huis in Antwerpen?",
+        body: "Er zijn vier soorten kopers, en ze verschillen minder in wat ze willen betalen dan in hoe zeker hun bod is.\n\nDe keuze hangt af van wat voor u het zwaarst weegt. Wie tijd heeft en een courant pand op een goede ligging verkoopt, haalt bij een particulier meestal de hoogste prijs. Wie een datum heeft, een leeg pand of een dossier met onbekenden, heeft meer aan een koper die niet van een bank afhangt.",
+        table: {
+          headers: ["Koper", "Wat hij zoekt", "Waar het vaak op vastloopt"],
+          rows: [
+            ["Gezin of starter met een lening", "Eigen woning, wil zelf afwerken", "Renovatiebudget bovenop de lening, voorwaarde van financiering"],
+            ["Investeerder-verhuurder", "Rendement na renovatie", "Woningkwaliteit, renovatieplicht, strengere premies"],
+            ["Professionele koper of huisopkoper", "Pand om volledig te renoveren", "Biedt lager dan de beste particulier, maar zonder voorwaarden"],
+            ["Projectontwikkelaar", "Extra volume of extra wooneenheden", "De bouwcode laat het bij de meeste rijhuizen niet toe"],
+          ],
+        },
+      },
+      {
+        heading: "Wat wachten kost: leegstand en het verkooprecht van 2027",
+        body: "Een renovatiepand staat vaak leeg, en leegstand is in Antwerpen niet gratis.\n\n**De leegstandsbelasting.** De stad heft een belasting op woningen en gebouwen die op 1 januari van het aanslagjaar minstens twaalf opeenvolgende maanden in het leegstandsregister staan. Het basisbedrag bedraagt volgens de stad 3.350 euro per woning. Het vorige reglement kende een vrijstelling voor een nieuwe eigenaar en voor wie aantoonbaar renoveert; voor de aanslagjaren 2026 tot 2031 geldt een nieuw reglement, dus vraag de actuele vrijstellingen na bij de stad voor u erop rekent. Daarnaast lopen de onroerende voorheffing en de verzekering van een leeg pand gewoon door.\n\n**Het verkooprecht voor uw koper.** Een koper betaalt in Vlaanderen 12 procent verkooprecht, of 2 procent als het zijn enige eigen woning wordt. De Vlaamse regering kondigde in haar Septemberverklaring van 2026 aan dat dit verlaagde tarief op 1 januari 2027 naar 3 procent gaat. Volgens het standpunt van de Vlaamse Belastingdienst telt daarbij de datum van het compromis. Bij het schrijven van dit artikel, begin december 2026, hadden wij de definitieve goedkeuring nog niet kunnen bevestigen. Voor een particuliere koper is dat een reden om het compromis nog dit jaar te tekenen; voor u als verkoper is het geen reden om overhaast te beslissen, want op een aankoop van 250.000 euro gaat het om 2.500 euro.\n\n**Het pand zelf.** Een leeg, onverwarmd huis gaat achteruit. Een lekkende goot wordt een natte muur, en een natte muur wordt een lager bod. Wie wacht, wacht best met een droog en afgesloten pand.",
+      },
+      {
+        heading: "Wat u vóór de verkoop wel en niet doet",
+        body: "De ervaring met Antwerpse renovatiepanden is eenduidig: werken uitvoeren vóór de verkoop loont zelden, documenten verzamelen loont altijd.\n\n**Wel doen:**\n\n• de **vergunningstoestand** opvragen: wat is vergund, en klopt dat met wat er staat, vooral bij een achterbouw of een opgedeeld pand;\n• **facturen en plannen** van vroegere werken verzamelen;\n• het pand **droog en afgesloten** houden en kleine lekken herstellen;\n• bij een klassieke verkoop de verplichte attesten laten opmaken: EPC, elektriciteitskeuring en asbestattest voor gebouwen van vóór 2001.\n\n**Niet doen:**\n\n• een nieuwe keuken of badkamer plaatsen in een huis dat een koper toch stript;\n• vocht of scheuren cosmetisch wegwerken;\n• zelf renoveren tot label D met de bedoeling daarna te verkopen.",
+      },
+      {
+        heading: "Verkopen of toch laten renoveren?",
+        body: "Niet iedereen met een renovatiepand wil verkopen. Soms gaat het om het ouderlijk huis dat in de familie moet blijven, of om een pand op een ligging die u niet meer terugvindt. Dan is de vraag niet wat een koper biedt, maar of u de renovatie kunt dragen: het budget, de vergunningen, de maanden werf en de beslissingen die erbij horen.\n\nWie die weg kiest, doet er goed aan het pand in één keer en in de juiste volgorde te laten aanpakken in plaats van jaar na jaar een stuk. In Antwerpen is dat het werk van **BERA PROJECTS**, dat totaalrenovaties uitvoert: van het strippen en de structuur tot de technieken en de afwerking, zodat een uitgeleefd rijhuis of een gedateerde bel-etage weer volledig nieuw leven krijgt.\n\nKomt u bij het rekenen uit op een budget of een termijn die u niet wil dragen, dan is verkopen zoals het is geen nederlaag maar een keuze. Beide routes vertrekken van dezelfde cijfers; het loont om ze naast elkaar te leggen voor u beslist.",
+      },
+      {
+        heading: "Zo werkt het bij wijkopenpanden.be",
+        body: "Wij kopen te renoveren huizen in de stad Antwerpen en de rand, en wij rekenen met de straat, niet met gemiddelden.\n\n• **Reactie binnen 2 uur, bezoek binnen 48 uur** en daarna een **schriftelijk bod** met de rekensom erbij: de eindwaarde waarvan wij vertrekken, de renovatiekost en de overige posten.\n• Wij kopen in de **huidige staat**, met inboedel, zonder herstellingen en zonder dat u attesten moet laten opmaken.\n• Wij kopen **met eigen middelen**: geen voorwaarde van financiering, geen bankschatting.\n• **Geen commissie**, de notaris van uw keuze, en een akte doorgaans binnen 2 tot 3 maanden, of later als u die tijd nodig heeft.\n\nNa de aankoop gaat het pand niet terug de markt op zoals het was. **BERA PROJECTS** voert de totaalrenovatie uit en maakt er opnieuw een volwaardige, energiezuinige woning van. Dat is ook waarom wij scherp kunnen rekenen: wij kennen de werkelijke renovatiekost van een Antwerps rijhuis uit de praktijk, niet uit een tabel.\n\nEn het eerlijke advies dat wij bij elk bezoek geven: is uw huis structureel gezond, ligt het in een gewilde straat en heeft u geen haast, dan brengt de klassieke markt meestal meer op. Onze meerwaarde ligt bij het pand dat zware werken vraagt, dat leegstaat, dat een vergunningsvraag heeft, of waar een datum vastligt.",
+      },
+    ],
+    relatedArticles: [
+      "oud-gebouw-te-renoveren-pand-verkopen",
+      "renovatiekosten-oud-pand-berekenen",
+      "renoveren-of-verkopen-oud-pand",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
+      "te-renoveren-appartement-verkopen",
+      "energie-renovatieplicht-vlaanderen-2026",
+      "leegstandsheffing-antwerpen-2026",
+      "geerfd-huis-verkopen-antwerpen",
+      "huisopkoper-antwerpen-waar-op-letten",
+      "wat-is-mijn-woning-waard-antwerpen",
+      "ontwikkelingspotentieel-perceel-pand-bepalen",
+    ],
+    relatedSituations: [
+      "opknappand-verkopen",
+      "huis-verkopen-antwerpen",
+      "rijhuis-verkopen-antwerpen",
+      "herenhuis-verkopen-antwerpen",
+      "vastgoedopkoper-antwerpen",
+      "schatting-pand",
+    ],
+    faqs: [
+      {
+        question: "Wat brengt een te renoveren huis in Antwerpen op?",
+        answer: "Dat hangt af van de waarde na renovatie in uw straat, verminderd met de renovatiekost, de bijkomende kosten en bij een professionele koper zijn marge. Ter oriëntatie: Fednot noemt voor 2025 een gemiddelde prijs van 272.829 euro voor een huis met label F, tegenover 498.667 euro voor label A. Dat zijn ruwe gemiddelden; een bod voor uw pand vraagt een bezoek.",
+      },
+      {
+        question: "Moet ik mijn huis renoveren tot label D voor ik het verkoop?",
+        answer: "Nee. De renovatieplicht rust op de koper: die moet een woning met label E of F binnen zes jaar na de akte tot label D of beter brengen. U mag verkopen zoals het huis er vandaag bij staat. De koper rekent die kost wel door in zijn bod.",
+      },
+      {
+        question: "Is mijn rijhuis meer waard omdat het in appartementen opgedeeld kan worden?",
+        answer: "In Antwerpen meestal niet. Volgens artikel 23 van de bouwcode mag een eengezinswoning tot 350 vierkante meter bruto vloeroppervlakte niet worden omgevormd tot een meergezinsgebouw. Bij grotere panden moet er minstens één woning van 130 vierkante meter met 15 vierkante meter buitenruimte overblijven. Een koper rekent uw rijhuis dus als eengezinswoning.",
+      },
+      {
+        question: "Wie biedt het meest voor een renovatiepand: een particulier of een opkoper?",
+        answer: "Op papier meestal een particulier die er zelf gaat wonen, omdat hij geen marge rekent. Maar hij koopt met een lening en moet de renovatie apart financieren, waardoor zijn bod vaker afspringt. Een professionele koper biedt doorgaans lager, maar zonder voorwaarde van financiering en met een vaste datum.",
+      },
+      {
+        question: "Wat kost een leegstaand renovatiepand in Antwerpen per jaar?",
+        answer: "Naast de onroerende voorheffing en de verzekering riskeert u de stedelijke leegstandsbelasting zodra het pand twaalf opeenvolgende maanden in het leegstandsregister staat. Het basisbedrag bedraagt volgens de stad 3.350 euro per woning. Vraag de actuele vrijstellingen na bij de stad, want sinds aanslagjaar 2026 geldt een nieuw reglement.",
+      },
+      {
+        question: "Kan ik mijn huis ook laten renoveren in plaats van het te verkopen?",
+        answer: "Ja. Wie het pand wil houden, laat het best in één keer en in de juiste volgorde aanpakken. In Antwerpen voert BERA PROJECTS zulke totaalrenovaties uit. Reken vooraf wel het volledige budget en de doorlooptijd door, en leg die naast een bod voor het pand in de huidige staat.",
+      },
+    ],
+  },
+  {
+    slug: "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+    title: "Wat gebeurt er met uw huis nadat u het aan een opkoper verkoopt? Van sleuteloverdracht tot totaalrenovatie",
+    metaTitle: "Wat doet een opkoper met uw huis na de verkoop?",
+    metaDescription:
+      "Wat gebeurt er met uw te renoveren huis na de verkoop aan een opkoper? Van ontruiming en vergunning tot totaalrenovatie, en hoe de opkoper eraan verdient.",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    intro:
+      "Na de notariële akte is de opkoper eigenaar en draagt hij alle risico's en kosten van het pand. Wat er daarna gebeurt, volgt bijna altijd hetzelfde spoor: het huis wordt leeggemaakt en onderzocht, er komt een ontwerp en waar nodig een vergunning, het pand wordt gestript en volledig gerenoveerd, en daarna wordt het verkocht of verhuurd. De opkoper verdient aan het verschil tussen de waarde na renovatie en alles wat hij erin steekt. Bij wijkopenpanden.be gebeurt die totaalrenovatie door BERA PROJECTS, in Antwerpen. Zeggenschap over het pand heeft u na de verkoop niet meer, behalve over wat u in het compromis liet opnemen. In dit artikel leest u stap voor stap wat er met uw huis gebeurt, en welke vragen u vooraf best stelt.",
+    sections: [
+      {
+        heading: "Waarom deze vraag ertoe doet",
+        body: "Wie een huis verkoopt waar hij is opgegroeid of waar zijn ouders vijftig jaar woonden, verkoopt meer dan stenen. De vraag wat er daarna mee gebeurt, wordt zelden hardop gesteld, maar speelt bij bijna elke verkoop van een renovatiepand mee. Wordt het gesloopt? Komen er studio's in? Staat het straks jaren leeg?\n\nEr is ook een nuchtere reden om het te willen weten. Wat een opkoper met het pand van plan is, bepaalt wat hij kan betalen. Wie begrijpt hoe de koper rekent, kan een bod beter beoordelen en weet welke vragen hij moet stellen.",
+      },
+      {
+        heading: "De eerste weken: sleutels, meters, verzekering en ontruiming",
+        body: "Op de dag van de akte gaat de eigendom over en betaalt de koper de prijs via de notaris. Vanaf dan is het pand zijn verantwoordelijkheid.\n\n• **Sleutels en meterstanden.** De standen van elektriciteit, gas en water worden genoteerd en de contracten gaan over. Voor u stopt de teller.\n• **Verzekering.** Uw brandverzekering loopt niet eindeloos door: ze eindigt van rechtswege uiterlijk drie maanden na de akte, en de koper sluit zijn eigen polis af. Een pand dat leegstaat of in verbouwing is, wordt anders verzekerd dan een bewoond huis.\n• **Ontruiming.** Koopt de opkoper met inboedel, dan regelt hij de ontruiming. Wat u wil houden, neemt u vóór de akte mee; spreek een duidelijke datum af voor de laatste doorgang.\n• **Attesten.** EPC, elektriciteitskeuring en asbestattest worden besteld als ze er nog niet zijn. Voor een gebouw van vóór 2001 brengt de asbestinventaris in kaart wat er bij het strippen veilig verwijderd moet worden.\n• **Leegstand.** Een leeg pand kan in Antwerpen op het leegstandsregister komen. Een koper die renoveert, moet dat dossier zelf opvolgen bij de stad.",
+      },
+      {
+        heading: "Onderzoek en ontwerp: wat mag er met het pand?",
+        body: "Voor er één muur sneuvelt, wordt het pand opgemeten en onderzocht: de structuur, het dak, de funderingen, de vochtbronnen, de vergunde toestand. Daaruit volgt een ontwerp, en uit het ontwerp volgt of er een vergunning nodig is.\n\n**Wat vandaag geldt in Vlaanderen.** Binnenverbouwingen zijn in beginsel vrijgesteld van een omgevingsvergunning. Sinds 1 maart 2026 geldt dat ook wanneer er stabiliteitswerken bij horen, en sinds 5 september 2026 is daarbij wel een architect verplicht. Een vergunning blijft nodig voor wijzigingen aan de gevel of het volume, voor een functiewijziging en voor het wijzigen van het aantal woongelegenheden.\n\n**Wat de Antwerpse bouwcode toevoegt.** Artikel 23 beschermt eengezinswoningen: een eengezinswoning tot 350 vierkante meter bruto vloeroppervlakte mag niet worden omgevormd tot een meergezinsgebouw. Bij grotere panden moet minstens één woning van 130 vierkante meter netto met 15 vierkante meter aansluitende buitenruimte behouden blijven.\n\nVoor wie zich afvraagt of het ouderlijk huis een blok studio's wordt, is dat het belangrijkste gegeven uit dit artikel. Het gewone Antwerpse rijhuis blijft na de renovatie wat het was: een woning voor één gezin. In straten met erfgoedwaarde of een beschermd stadsgezicht blijft ook de gevel behouden; daar ligt de vernieuwing binnen.",
+      },
+      {
+        heading: "De totaalrenovatie in zes fasen",
+        body: "Een totaalrenovatie is geen opknapbeurt. Het pand wordt teruggebracht tot zijn structuur en van daaruit opnieuw opgebouwd. De volgorde ligt vast, omdat elke fase de volgende mogelijk maakt: wie afwerkt in een huis dat nog nat is, of technieken plaatst voor de schil geïsoleerd is, betaalt het werk twee keer.\n\nBij wijkopenpanden.be voert **BERA PROJECTS** die werken uit. Dat het hele traject bij één uitvoerder zit, heeft een praktisch voordeel: de ploeg die stript, weet wat de ploeg van de technieken nodig heeft, en niemand schuift de planning door naar een ander.\n\nHoe lang dat duurt, hangt af van de staat van het pand en van de vergunning. Reken voor een rijhuis op maanden, en bij een pand met structurele problemen of een vergunningstraject op ruim een jaar. In die periode brengt het pand niets op en lopen alle kosten door; dat is een van de posten die een opkoper in zijn bod verrekent.",
+        table: {
+          headers: ["Fase", "Wat er gebeurt", "Waarom op dit moment"],
+          rows: [
+            ["1. Strippen en asbest", "Afwerking, oude leidingen en asbesthoudend materiaal verwijderen", "Pas daarna is de echte staat van het gebouw zichtbaar"],
+            ["2. Structuur en droogmaken", "Funderingen, balklagen, draagmuren, vochtbestrijding", "Alles wat volgt, steunt hierop"],
+            ["3. Dak, gevel en ramen", "Dak vernieuwen en isoleren, gevel herstellen, nieuw schrijnwerk", "Het gebouw moet wind- en waterdicht zijn voor het binnenwerk begint"],
+            ["4. Technieken", "Elektriciteit, sanitair, verwarming, ventilatie", "De warmtevraag van de geïsoleerde schil bepaalt de installatie"],
+            ["5. Afwerking", "Pleisterwerk, vloeren, keuken, badkamer, schilderwerk", "Als laatste, zodat niets beschadigd raakt"],
+            ["6. Keuring en oplevering", "Nieuw EPC, elektriciteitskeuring, opleverdossier", "Bewijst dat de woning aan de normen voldoet"],
+          ],
+        },
+      },
+      {
+        heading: "Hoe verdient een opkoper hieraan?",
+        body: "Een opkoper verdient aan het verschil tussen wat het pand na de renovatie waard is en alles wat hij erin steekt. Dat is geen geheim en het hoort er ook geen te zijn: wie u belooft dat hij de marktprijs betaalt én eraan verdient, vertelt u niet alles.\n\nNaast uw prijs en de renovatie betaalt een professionele koper een reeks kosten die u als verkoper niet ziet.\n\nDe conclusie voor u: een correct bod is geen willekeurige korting, maar de uitkomst van een rekensom. Vraag de opkoper om die som te tonen. Wie ze niet wil of kan uitleggen, heeft ze niet gemaakt.",
+        table: {
+          headers: ["Kost voor de koper", "Wat de regel is", "Gevolg voor het bod"],
+          rows: [
+            ["Verkooprecht bij aankoop", "12 procent als algemeen tarief; 4 procent voor beroepspersonen (vastgoedhandelaars) met een beroepsverklaring", "Lagere aankoopkost laat een hoger bod toe"],
+            ["Termijn bij het tarief van 4 procent", "Doorverkopen bij akte uiterlijk op 31 december van het achtste jaar na de aankoop", "Tijdsdruk ligt bij de koper, niet bij u"],
+            ["Renovatieplicht", "Label E of F moet binnen 6 jaar na de akte label D of beter zijn, ook voor een vennootschap", "De energetische renovatie is geen keuze"],
+            ["Financiering en aanhoudkosten", "Rente, verzekering, onroerende voorheffing, eventuele leegstandsbelasting", "Elke maand werf kost geld"],
+            ["Bouwrisico", "Meerwerk, verborgen gebreken, prijsstijgingen", "Verklaart de risicomarge"],
+            ["Verkoop of verhuur achteraf", "Kosten van de wederverkoop of het beheer", "Zit in de marge"],
+          ],
+        },
+      },
+      {
+        heading: "Wat u vooraf kunt afspreken, en wat niet",
+        body: "Na de akte beslist de nieuwe eigenaar. Dat geldt bij elke verkoop, ook aan een particulier. Wat u belangrijk vindt, regelt u dus vóór het compromis.\n\n**Wat u wel kunt vastleggen:**\n\n• **de datum van de akte**, vroeger of later naargelang wat u nodig heeft;\n• **blijven wonen na de verkoop**, voor enkele weken of langer, met een duidelijke overeenkomst;\n• **wat er met de inboedel gebeurt** en wat u nog meeneemt;\n• **wat u gemeld hebt over de staat van het pand**, zodat er achteraf geen discussie is. De clausule dat u verkoopt in de staat waarin het pand zich bevindt, beschermt u alleen voor gebreken die u niet kende.\n\n**Wat u in de praktijk niet kunt afdwingen:** dat het huis nooit verbouwd, verkocht of verhuurd wordt. Zo'n beding is theoretisch denkbaar, maar het drukt de prijs en is moeilijk te handhaven. In Antwerpen beschermen de bouwcode en de erfgoedregels het karakter van een woning beter dan een clausule dat kan.\n\n**Eén vraag stelt u altijd: wie koopt er echt?** Sommige partijen tekenen een compromis om het pand meteen door te schuiven naar een andere koper. Dat kan via een commandverklaring, waarbij de werkelijke koper binnen enkele werkdagen na het compromis wordt aangewezen. Verboden is dat niet, maar u wil weten met wie u aan tafel zit en wie de prijs betaalt. Vraag het letterlijk: koopt u zelf, met eigen middelen, en wie voert de werken uit?",
+      },
+      {
+        heading: "Wat er van het ouderlijk huis overblijft",
+        body: "Na een totaalrenovatie herkent u de binnenkant niet meer. De indeling is opengewerkt, de trap staat soms elders, de kelder is droog en de zolder is een slaapkamer geworden. Dat is voor sommige verkopers moeilijk, en het is eerlijker om dat vooraf te zeggen.\n\nWat doorgaans blijft, is wat de straat ziet: de gevel, de dakvorm, de plaats van het huis in de rij. En wat ervoor in de plaats komt, is een woning waar opnieuw een gezin dertig of veertig jaar kan wonen, in plaats van een pand dat elk jaar verder achteruitgaat.\n\nVeel verkopers vinden daar uiteindelijk rust in. Een huis dat leegstaat, verkommert. Een huis dat grondig wordt aangepakt, krijgt een tweede leven. Dat is precies wat **BERA PROJECTS** in Antwerpen doet: verouderde panden weer volledig nieuw leven inblazen, zodat ze opnieuw bewoond worden.",
+      },
+      {
+        heading: "Zo werkt het bij wijkopenpanden.be",
+        body: "Bij ons weet u vooraf wat er met uw pand gebeurt, omdat aankoop en renovatie op elkaar aansluiten.\n\n• **Wij kopen zelf, met eigen middelen.** Geen voorwaarde van financiering, en wij zeggen u wie de koper is.\n• **U krijgt een schriftelijk bod met de rekensom**: de waarde na renovatie waarvan wij vertrekken, de renovatiekost en de overige posten.\n• **Wij kopen in de huidige staat**, met inboedel, zonder herstellingen en zonder dat u attesten moet laten opmaken.\n• **Geen commissie**, de notaris van uw keuze, een akte doorgaans binnen 2 tot 3 maanden, en de mogelijkheid om na de verkoop nog een tijd te blijven wonen.\n• **De totaalrenovatie gebeurt door BERA PROJECTS**, in Antwerpen. Het pand wordt niet doorgeschoven of opgelapt, maar van structuur tot afwerking vernieuwd.\n\nWij zeggen er ook bij wanneer u ons niet nodig hebt. Is uw huis instapklaar of vraagt het enkel een opfrisbeurt, dan haalt u op de klassieke markt meestal een hogere prijs. Onze aanpak is gemaakt voor het pand dat een grondige renovatie vraagt en voor de verkoper die zekerheid en een datum belangrijker vindt dan de laatste euro.",
+      },
+    ],
+    relatedArticles: [
+      "wat-is-een-vastgoedopkoper",
+      "huisopkoper-antwerpen-waar-op-letten",
+      "huis-verkopen-aan-opkoper-verstandig",
+      "fouten-bij-verkopen-aan-opkoper",
+      "betrouwbaar-verkopen-aan-opkoper",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "oud-gebouw-te-renoveren-pand-verkopen",
+      "renovatiekosten-oud-pand-berekenen",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
+      "te-renoveren-appartement-verkopen",
+      "blijven-wonen-na-verkoop",
+      "brandverzekering-bij-verkoop-woning-overgang-en-opzeg",
+    ],
+    relatedSituations: [
+      "opknappand-verkopen",
+      "vastgoedopkoper-antwerpen",
+      "hoe-wij-werken",
+      "huis-verkopen-antwerpen",
+      "huis-verkopen-bij-erfenis",
+      "blijven-wonen",
+    ],
+    faqs: [
+      {
+        question: "Wordt mijn huis gesloopt nadat ik het aan een opkoper verkoop?",
+        answer: "Meestal niet. Een rijhuis wordt doorgaans gestript en volledig gerenoveerd, niet gesloopt. Slopen is eerder een optie bij een vrijstaande woning in zeer slechte staat op een ruim perceel. In straten met erfgoedwaarde blijft ook de gevel behouden. Vraag de koper vóór het compromis wat hij van plan is.",
+      },
+      {
+        question: "Kan de opkoper van mijn huis appartementen of studio's maken?",
+        answer: "In Antwerpen zelden. Artikel 23 van de bouwcode verbiedt het omvormen van een eengezinswoning tot 350 vierkante meter bruto vloeroppervlakte tot een meergezinsgebouw. Bij grotere panden moet minstens één woning van 130 vierkante meter met 15 vierkante meter buitenruimte behouden blijven, en het wijzigen van het aantal woongelegenheden vraagt altijd een vergunning.",
+      },
+      {
+        question: "Hoeveel verdient een opkoper aan mijn huis?",
+        answer: "Zijn marge is het verschil tussen de waarde na renovatie en de som van uw prijs, de renovatiekost, het verkooprecht, de financiering, de aanhoudkosten en het bouwrisico. Een vast percentage bestaat niet. Vraag de opkoper om zijn rekensom te tonen: een correct bod is de uitkomst van die som, geen willekeurige korting.",
+      },
+      {
+        question: "Mag de opkoper mijn huis meteen doorverkopen?",
+        answer: "Ja, na de akte beslist de eigenaar. Sommige partijen schuiven een pand zelfs al bij het compromis door via een commandverklaring. Vraag daarom vooraf of de opkoper zelf koopt, met eigen middelen, en wie de werken uitvoert. Bij wijkopenpanden.be kopen wij zelf en gebeurt de totaalrenovatie door BERA PROJECTS.",
+      },
+      {
+        question: "Ben ik nog aansprakelijk als de opkoper tijdens de renovatie gebreken ontdekt?",
+        answer: "Voor gebreken die u niet kende, beschermt de clausule dat u verkoopt in de staat waarin het pand zich bevindt. Voor gebreken die u kende en verzweeg, geldt die bescherming niet. Meld dus wat u weet en laat het opnemen in het compromis. Een koper die koopt om te renoveren, rekent bovendien op gebreken.",
+      },
+      {
+        question: "Kan ik nog in het huis blijven wonen na de verkoop?",
+        answer: "Ja, als u dat vooraf afspreekt. De datum van de akte en een periode van bewoning na de verkoop kunnen in het compromis worden vastgelegd. De renovatie start dan pas nadat u vertrokken bent.",
+      },
+    ],
+  },
+  {
+    slug: "te-renoveren-appartement-verkopen",
+    title: "Een te renoveren appartement verkopen: asbestattest van de gemene delen, geplande werken en de renovatieplicht",
+    metaTitle: "Te renoveren appartement verkopen: VME, asbest en EPC",
+    metaDescription:
+      "Verouderd appartement verkopen? Vanaf 1 januari 2027 is het asbestattest van de gemene delen nodig. Wat VME, werken en label F met uw prijs doen.",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    intro:
+      "Een te renoveren appartement verkoopt u niet alleen: u verkoopt ook uw aandeel in een gebouw, en de staat van dat gebouw weegt vaak zwaarder op de prijs dan uw eigen keuken of badkamer. Drie zaken bepalen wat een koper biedt: de werken die de vereniging van mede-eigenaars al besliste of nog moet beslissen, het energielabel van uw appartement, en of de papieren in orde zijn. Dat laatste wordt op 1 januari 2027 dringend. Vanaf die datum moet bij elke verkoop van een appartement in een gebouw van vóór 2001 ook het asbestattest van de gemene delen voorliggen; ontbreekt het, dan blokkeert de overdracht volgens de OVAM. Half november 2026 had minder dan de helft van de betrokken gebouwen er één.",
+    sections: [
+      {
+        heading: "Bij een appartement verkoopt u ook het gebouw",
+        body: "Een koper van een huis kijkt naar één dak, één gevel en één verwarmingsketel, en beslist daar zelf over. Een koper van een appartement koopt een privatief deel en een aandeel in de gemene delen: dak, gevel, lift, trappenhal, leidingen, soms de stookplaats. Over die delen beslist hij niet alleen, maar hij betaalt wel mee.\n\nDaarom leest een goed geïnformeerde koper eerst de notulen van de algemene vergaderingen en pas daarna uw advertentie. Hij wil weten:\n\n• welke grote werken al beslist zijn, en of de oproepen tot betaling al verstuurd werden;\n• welke werken eraan komen maar nog niet gestemd zijn;\n• hoeveel er in het reservekapitaal zit;\n• of er achterstallen, geschillen of rechtszaken lopen.\n\nIn Antwerpen speelt dit vooral in de appartementsgebouwen uit de jaren 1960 tot 1980 op de Linkeroever, in Deurne-Zuid, rond het station van Berchem, langs de Bredabaan in Merksem en rond de Bist in Wilrijk. Die gebouwen zijn aan gevel-, dak- en liftwerken toe, en de mede-eigenaars zijn het niet altijd eens over het tempo. Een appartement in zo'n gebouw heeft twee renovaties voor de boeg: die van de unit en die van het gebouw.",
+      },
+      {
+        heading: "1 januari 2027: zonder asbestattest van de gemene delen geen overdracht",
+        body: "Voor uw eigen appartement in een gebouw van vóór 2001 hebt u bij verkoop al langer een asbestattest nodig. Nieuw is het attest voor de gemene delen.\n\nDe OVAM is duidelijk: uiterlijk op **31 december 2026** moet elke vereniging van mede-eigenaars van een gebouw van vóór 2001 over een asbestattest van de gemene delen beschikken. **Vanaf 1 januari 2027** moet bij elke overdracht van een privatief deel zowel het attest van het appartement als dat van de gemene delen aan de kandidaat-koper overhandigd worden. Is het er niet, dan wordt de overdracht geblokkeerd. De verantwoordelijkheid ligt bij de VME, niet bij u, maar u bent wel degene die niet kan verkopen.\n\nVeel gebouwen zijn niet klaar. Volgens cijfers die de VRT op 18 november 2026 publiceerde, had op dat moment 43 procent van de betrokken gebouwen een attest. De OVAM waarschuwt dat de wachttijden bij de asbestdeskundigen oplopen naarmate de deadline nadert.\n\nWat u vandaag doet:\n\n1. **Vraag de syndicus schriftelijk** of het attest van de gemene delen er is, en vraag een kopie.\n2. **Is het er niet**, vraag dan wanneer de inventarisatie gepland is en dring aan op een datum. Zet het zo nodig op de agenda van de algemene vergadering.\n3. **Plan uw verkoop realistisch.** Het attest moet aan de kandidaat-koper overhandigd worden; reken er in 2027 dus op dat het er moet zijn vóór u een compromis tekent.\n4. **Bestel het attest van uw eigen appartement** als u dat nog niet hebt.",
+        table: {
+          headers: ["Datum van de overdracht", "Attest van uw appartement", "Attest van de gemene delen"],
+          rows: [
+            ["Tot en met 31 december 2026", "Verplicht bij bouwjaar vóór 2001", "Meedelen aan de koper als het al bestaat"],
+            ["Vanaf 1 januari 2027", "Verplicht bij bouwjaar vóór 2001", "Verplicht; zonder attest blokkeert de overdracht"],
+            ["Gebouw van 2001 of later", "Niet verplicht", "Niet verplicht"],
+          ],
+        },
+      },
+      {
+        heading: "Wat de syndicus aanlevert, en wie welke kosten draagt",
+        body: "**Artikel 3.94 van het Burgerlijk Wetboek** regelt welke informatie een koper krijgt en hoe de kosten verdeeld worden. Er zijn twee momenten.\n\n**Vóór het compromis.** De notaris, de makelaar of u zelf vraagt bij de syndicus de basisinformatie op, die hij binnen **vijftien dagen** moet bezorgen: het werkkapitaal en het reservekapitaal, uw eventuele achterstallen, de oproepen tot inbreng in het reservekapitaal, de hangende rechtszaken, de notulen van de algemene vergaderingen van de laatste drie jaar, de afrekeningen van de laatste twee jaar en de laatst goedgekeurde balans.\n\n**Bij de akte.** De notaris vraagt de syndicus per aangetekende zending naar de kosten waartoe al beslist is; de syndicus heeft daarvoor **dertig dagen**.\n\nDe verdeling van de kosten draait om twee data: wanneer de algemene vergadering besliste, en wanneer de syndicus om betaling vroeg. Die wettelijke verdeling is van aanvullend recht: u kunt er in het compromis van afwijken, en bij grote geplande werken gebeurt dat ook vaak.",
+        table: {
+          headers: ["Kost", "Wie draagt ze volgens de wet", "Opmerking"],
+          rows: [
+            ["Gewone lasten", "De koper, vanaf het moment dat hij de gemene delen kan gebruiken", "Verrekening pro rata bij de akte"],
+            ["Werken beslist vóór de overdracht, betaling al opgevraagd", "De verkoper", "De oproep dateert van vóór de overdracht"],
+            ["Werken beslist vóór de overdracht, betaling pas nadien opgevraagd", "De koper", "Hij zal dit bedrag van zijn bod aftrekken"],
+            ["Werken beslist tussen compromis en akte", "De koper, als hij een volmacht had voor de vergadering", "Geef de koper die volmacht"],
+            ["Uw aandeel in het reservekapitaal", "Blijft eigendom van de VME", "U krijgt het niet terug"],
+            ["Uw aandeel in het werkkapitaal", "Wordt u terugbetaald voor de periode na de overdracht", "Wordt opgevraagd bij de koper"],
+          ],
+        },
+      },
+      {
+        heading: "Geplande grote werken: het bedrag dat de koper al ziet",
+        body: "Een gevelrenovatie, een nieuw dak of een nieuwe lift kost per appartement al snel duizenden tot tienduizenden euro's. Een koper die de notulen leest, rekent dat bedrag mee, of het nu al beslist is of nog niet.\n\n**Hoe de vergadering beslist.** Volgens artikel 3.88 van het Burgerlijk Wetboek is voor werken aan de gemene delen een meerderheid van **twee derde** van de stemmen nodig. Voor wettelijk opgelegde werken en werken tot behoud van het gebouw volstaat een **volstrekte meerderheid**. Voor afbraak of volledige heropbouw om redenen van veiligheid of hygiëne is **vier vijfde** nodig.\n\n**Het reservekapitaal.** De wet verplicht de VME om een reservekapitaal aan te leggen, met een jaarlijkse bijdrage van minstens **5 procent** van de gewone gemeenschappelijke lasten van het voorgaande boekjaar (artikel 3.86). Alleen met een meerderheid van vier vijfde kan de vergadering beslissen dat niet te doen. In veel oudere gebouwen is dat kapitaal veel te klein voor de werken die eraan komen, en dat leest een koper als een toekomstige oproep tot betaling.\n\n**Wat het voor uw prijs betekent:**\n\n• **Beslist en betaald**: het werk is uw kost geweest en verhoogt de waarde van het gebouw. Zeg het uitdrukkelijk.\n• **Beslist, nog niet opgevraagd**: de koper betaalt het en trekt het van zijn bod af. U kunt ook afspreken dat u het draagt en de prijs behoudt.\n• **Nodig, maar nog niet beslist**: het lastigste geval. Niemand kent het bedrag of de datum, dus de koper rekent ruim. Een raming of studie van de VME helpt hier meer dan geruststellende woorden.",
+      },
+      {
+        heading: "De renovatieplicht geldt per appartement",
+        body: "De Vlaamse renovatieplicht geldt ook voor appartementen. Wie een appartement met EPC-label E of F koopt, moet het volgens vlaanderen.be binnen **zes jaar** na de akte renoveren tot **label D of beter**. De plicht geldt voor de wooneenheid, niet voor het gebouw als geheel en niet voor de collectieve onderdelen. De boete bij niet-naleving bedraagt 500 tot 5.000 euro per wooneenheid en heft de verplichting niet op. Het strengere pad dat vanaf 2028 gepland was, wordt volgens de Vlaamse overheid afgeschaft.\n\nHet probleem bij een appartement is dat de koper niet alles zelf in de hand heeft. Ramen, binnenisolatie en een nieuwe ketel kan hij meestal zelf aanpakken. Maar als label D niet haalbaar is zonder dakisolatie of gevelwerken, heeft hij de VME nodig. De Vlaamse overheid wijst erop dat wettelijk verplichte werken met een gewone meerderheid beslist kunnen worden, en dat een mede-eigenaar naar de vrederechter kan stappen als nodige werken geblokkeerd worden. Een vrijstelling voor de koper als de VME niet meewerkt, vonden wij niet.\n\nDaarnaast bestaat het **EPC van de gemeenschappelijke delen**. Elk bestaand appartementsgebouw met minstens twee wooneenheden moet er één hebben. Het is maximaal tien jaar geldig, de VME laat het opmaken via de syndicus, en bij verkoop geeft u een kopie aan de kandidaat-koper. Zonder volledig EPC van de gemeenschappelijke delen kan het EPC van uw eigen appartement niet opgemaakt worden.\n\nWat het label met de prijs doet, tonen de cijfers van de notarissen. In de barometer van Fednot over 2025 kostte een appartement met label F gemiddeld 203.488 euro, tegenover 244.012 euro een jaar eerder, terwijl appartementen met label A stegen tot gemiddeld 346.287 euro. Het zijn ruwe gemiddelden, maar de richting is duidelijk: de kloof wordt groter.",
+      },
+      {
+        heading: "Wat u in uw eigen appartement wel en niet zelf mag vernieuwen",
+        body: "Wie overweegt het appartement eerst op te knappen, botst op de basisakte en het reglement van mede-eigendom. Die bepalen wat privatief is en wat gemeen, en dat verschilt per gebouw.\n\n• **Binnen uw appartement** (keuken, badkamer, vloeren, binnenmuren die niet dragen, elektriciteit) beslist u in principe zelf.\n• **Ramen** zijn volgens de basisakte soms privatief en soms gemeen. Ook als ze van u zijn, bent u meestal gebonden aan het uitzicht van het gebouw: kleur, indeling, materiaal. Afwijken vraagt toestemming van de VME.\n• **Alles wat het uitzicht of de structuur raakt** (terras, gevel, dragende muren, gemeenschappelijke leidingen) vraagt een beslissing van de algemene vergadering.\n\nLees dus eerst de basisakte en vraag bij twijfel de syndicus, voor u een offerte tekent.",
+      },
+      {
+        heading: "Opknappen of verkopen zoals het is",
+        body: "De afweging is bij een appartement eenvoudiger dan bij een huis, omdat een deel van het probleem buiten uw bereik ligt.\n\n**Het gebouw is gezond, uw unit is verouderd.** Dan kan een gerichte opfrisbeurt renderen, en haalt u op de klassieke markt een goede prijs. Een volledige renovatie met de bedoeling om te verkopen, verdient zich zelden terug: de koper wil zijn eigen keuken.\n\n**Het gebouw is het probleem.** Dan verandert een nieuwe badkamer niets aan wat de koper in de notulen leest. Steek uw energie in het dossier: attesten, notulen, ramingen, en duidelijkheid over wie welke oproep betaalt.\n\n**U wil het appartement houden.** Dan loont het om de unit in één keer grondig aan te pakken, binnen wat de basisakte toelaat. In Antwerpen voert **BERA PROJECTS** zulke totaalrenovaties uit, ook van appartementen: nieuwe technieken, een nieuwe indeling en een afwerking die het appartement weer volledig nieuw leven geeft.\n\nIn alle gevallen geldt: regel de papieren eerst. Een appartement zonder attest van de gemene delen is vanaf 2027 niet over te dragen, hoe mooi de keuken ook is.",
+      },
+      {
+        heading: "Zo werkt het bij wijkopenpanden.be",
+        body: "Wij kopen te renoveren appartementen in de regio Antwerpen, ook in gebouwen waar grote werken aankomen.\n\n• **Wij vragen de stukken zelf op bij de syndicus**: notulen, afrekeningen, reservekapitaal, geplande werken. U hoeft dat dossier niet samen te stellen.\n• U krijgt **binnen 2 uur een reactie** en na één bezoek een **schriftelijk bod**, waarin de geplande werken van de VME als afzonderlijke post staan. U ziet dus wat het gebouw u kost en wat uw unit.\n• Wij kopen in de **huidige staat**, met inboedel, **met eigen middelen** en zonder voorwaarde van financiering.\n• **Geen commissie**, de notaris van uw keuze. Voor de datum van de akte houden wij rekening met het asbestattest van de gemene delen: is dat er nog niet, dan volgen wij het mee op bij de syndicus.\n\nNa de aankoop krijgt het appartement een totaalrenovatie door **BERA PROJECTS**, zodat het opnieuw voldoet aan wat een bewoner vandaag verwacht en aan de energienormen die de overheid oplegt.\n\nHet eerlijke advies: is uw appartement in orde en zit het gebouw goed in elkaar, dan verkoopt u op de klassieke markt meestal beter. Wij zijn er voor het appartement dat een grondige renovatie vraagt, in een gebouw waar kopers met een lening voor terugschrikken.",
+      },
+    ],
+    relatedArticles: [
+      "appartement-vme-syndicus-verkopen",
+      "asbestattest-bij-verkoop-woning",
+      "energie-renovatieplicht-vlaanderen-2026",
+      "epc-attest-antwerpen",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "renoveren-of-verkopen-oud-pand",
+      "renovatiekosten-oud-pand-berekenen",
+      "keuringen-bij-verkoop-woning",
+      "mede-eigendom-verkopen",
+      "ontbrekend-busnummer-onvergund-appartement-antwerpen",
+    ],
+    relatedSituations: [
+      "appartement-snel-verkopen",
+      "appartement-verkopen-antwerpen",
+      "opknappand-verkopen",
+      "pand-met-huurders-verkopen",
+      "schatting-pand",
+    ],
+    faqs: [
+      {
+        question: "Kan ik mijn appartement in 2027 verkopen zonder asbestattest van de gemene delen?",
+        answer: "Nee, niet als het gebouw van vóór 2001 dateert. Volgens de OVAM moet vanaf 1 januari 2027 bij elke overdracht zowel het asbestattest van het appartement als dat van de gemene delen voorliggen; ontbreekt het, dan blokkeert de overdracht. De VME moet het attest laten opmaken. Vraag de syndicus dus nu al naar de stand van zaken.",
+      },
+      {
+        question: "Wie betaalt de grote werken waartoe de VME al besliste?",
+        answer: "Volgens artikel 3.94 van het Burgerlijk Wetboek draagt de koper de kosten van werken waartoe vóór de overdracht beslist werd, als de syndicus pas na de overdracht om betaling vraagt. Werd de betaling al eerder opgevraagd, dan is ze voor de verkoper. U kunt in het compromis een andere verdeling afspreken.",
+      },
+      {
+        question: "Krijg ik mijn aandeel in het reservekapitaal terug als ik verkoop?",
+        answer: "Nee. Uw aandeel in het reservekapitaal blijft eigendom van de vereniging van mede-eigenaars. Enkel uw aandeel in het werkkapitaal wordt verrekend voor de periode waarin u het appartement niet meer gebruikt.",
+      },
+      {
+        question: "Moet de koper van mijn appartement met label F het renoveren?",
+        answer: "Ja. De koper van een appartement met EPC-label E of F moet het binnen zes jaar na de akte tot label D of beter brengen. De plicht geldt per wooneenheid. Zijn daarvoor werken aan dak of gevel nodig, dan moet de VME meewerken; een vrijstelling voor het geval dat ze weigert, vonden wij niet.",
+      },
+      {
+        question: "Loont het om mijn appartement te renoveren voor ik het verkoop?",
+        answer: "Een gerichte opfrisbeurt kan renderen als het gebouw gezond is. Een volledige renovatie met verkoopintentie verdient zich zelden terug. Is het gebouw zelf het probleem, met grote werken op komst, dan verandert een nieuwe keuken weinig aan wat de koper in de notulen leest. Zorg dan vooral dat het dossier volledig is.",
+      },
+      {
+        question: "Koopt wijkopenpanden.be een appartement in een gebouw met geplande werken?",
+        answer: "Ja. Wij vragen de stukken zelf op bij de syndicus en nemen de geplande werken als afzonderlijke post op in ons schriftelijk bod. Wij kopen in de regio Antwerpen in de huidige staat en met eigen middelen. Na de aankoop krijgt het appartement een totaalrenovatie door BERA PROJECTS.",
       },
     ],
   },

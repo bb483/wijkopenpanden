@@ -174,7 +174,20 @@ export const situations: Situation[] = [
       },
     ],
     relatedPropertyTypes: ["rijhuis-verkopen-antwerpen", "herenhuis-verkopen-antwerpen", "villa-verkopen-antwerpen", "huis-snel-verkopen", "hoeve-boerderij-snel-verkopen"],
-    relatedArticles: ["oud-gebouw-te-renoveren-pand-verkopen", "renovatiekosten-oud-pand-berekenen", "renoveren-of-verkopen-oud-pand", "ontwikkelingspotentieel-perceel-pand-bepalen", "commissie-makelaar-belgie", "pand-in-slechte-staat-verkopen", "pand-verkopen-aan-projectontwikkelaar"],
+    relatedArticles: [
+      "oud-gebouw-te-renoveren-pand-verkopen",
+      "renovatiekosten-oud-pand-berekenen",
+      "renoveren-of-verkopen-oud-pand",
+      "ontwikkelingspotentieel-perceel-pand-bepalen",
+      "commissie-makelaar-belgie",
+      "pand-in-slechte-staat-verkopen",
+      "pand-verkopen-aan-projectontwikkelaar",
+      "te-renoveren-huis-verkopen-antwerpen",
+      "huis-met-vochtproblemen-of-huiszwam-verkopen",
+      "huis-met-scheuren-of-stabiliteitsproblemen-verkopen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
+      "te-renoveren-appartement-verkopen",
+    ],
     faqs: [
       {
         question: "Moet ik het pand leegmaken voor de verkoop aan wijkopenpanden.be?",
@@ -348,7 +361,7 @@ export const situations: Situation[] = [
     extraSections: [
       {
         heading: "Wat een Antwerpse huisopkoper anders doet dan een landelijke",
-        body: "Een opkoper die van op afstand werkt, rekent met gemiddelden. Wij rekenen met de straat. In Borgerhout en Berchem dateert bijna de helft van de woningen van vóór 1946: strokenfunderingen, opstijgend vocht en elektriciteit van vóór 1981 zijn er standaard, en wij kennen de kost daarvan per pandtype. In Deurne, Merksem en Wilrijk domineren de naoorlogse gezinswoningen met enkel glas en een stookolietank. Op de Linkeroever en in Deurne-Zuid bepaalt de staat van de gemene delen van het appartementsblok de prijs, niet uw eigen unit.\n\nDaar komen de stedelijke instrumenten bij die een bod in Antwerpen mee bepalen: de bouwcode, die een eengezinswoning beschermt tegen opdeling tenzij één woning van minstens 100 vierkante meter met buitenruimte behouden blijft; het beschermd stadsgezicht in Zurenborg en delen van het centrum; de luchthavenzone in Deurne-Zuid; en het stedelijke leegstandsregister met zijn jaarlijks stijgende heffing. Wie die regels niet kent, biedt fout, naar boven of naar beneden.",
+        body: "Een opkoper die van op afstand werkt, rekent met gemiddelden. Wij rekenen met de straat. In Borgerhout en Berchem dateert bijna de helft van de woningen van vóór 1946: strokenfunderingen, opstijgend vocht en elektriciteit van vóór 1981 zijn er standaard, en wij kennen de kost daarvan per pandtype. In Deurne, Merksem en Wilrijk domineren de naoorlogse gezinswoningen met enkel glas en een stookolietank. Op de Linkeroever en in Deurne-Zuid bepaalt de staat van de gemene delen van het appartementsblok de prijs, niet uw eigen unit.\n\nDaar komen de stedelijke instrumenten bij die een bod in Antwerpen mee bepalen: de bouwcode, die eengezinswoningen tot 350 vierkante meter bruto vloeroppervlakte beschermt tegen opdeling en bij grotere panden minstens één woning van 130 vierkante meter met buitenruimte eist; het beschermd stadsgezicht in Zurenborg en delen van het centrum; de luchthavenzone in Deurne-Zuid; en het stedelijke leegstandsregister met zijn jaarlijks stijgende heffing. Wie die regels niet kent, biedt fout, naar boven of naar beneden.",
       },
       {
         heading: "Zo toetst u ons, of elke andere opkoper",
@@ -400,6 +413,7 @@ export const situations: Situation[] = [
       "betrouwbaar-verkopen-aan-opkoper",
       "bod-aanvragen-vrijblijvend-bindend",
       "verkoop-kosten-berekenen",
+      "wat-gebeurt-er-met-uw-huis-na-verkoop-aan-opkoper",
     ],
     faqs: [
       {
@@ -818,7 +832,7 @@ export const situations: Situation[] = [
       "Appartement snel verkopen in Antwerpen? Wij kopen rechtstreeks aan met eigen middelen, ook met achterstallige VME-lasten of zware werken op komst. Contact binnen 2 uur.",
     h1: "Appartement snel verkopen in Antwerpen",
     intro:
-      "Bij een appartement wordt de snelheid van uw verkoop niet bepaald door uzelf, maar door een derde partij: de syndicus. De informatie die u wettelijk aan de koper moet bezorgen — de afrekening van de gemeenschappelijke lasten, het bedrag van het reservekapitaal en het werkkapitaal, de openstaande schulden van de vereniging van mede-eigenaars, de lopende procedures en de beslissingen over grote werken — komt uit zijn kantoor, en dus op zijn tempo. Daar bovenop kwam sinds 1 mei 2025 het asbestattest voor de gemene delen. wijkopenpanden.be koopt appartementen rechtstreeks aan en vraagt dat volledige dossier zelf op bij de syndicus.",
+      "Bij een appartement wordt de snelheid van uw verkoop niet bepaald door uzelf, maar door een derde partij: de syndicus. De informatie die u wettelijk aan de koper moet bezorgen — de afrekening van de gemeenschappelijke lasten, het bedrag van het reservekapitaal en het werkkapitaal, de openstaande schulden van de vereniging van mede-eigenaars, de lopende procedures en de beslissingen over grote werken — komt uit zijn kantoor, en dus op zijn tempo. Daar bovenop komt vanaf 1 januari 2027 het asbestattest voor de gemene delen, dat elke vereniging van mede-eigenaars van een gebouw van vóór 2001 uiterlijk op 31 december 2026 moet hebben. wijkopenpanden.be koopt appartementen rechtstreeks aan en vraagt dat volledige dossier zelf op bij de syndicus.",
     painPoints: [
       "De syndicus laat wekenlang op zich wachten met de documenten die de notaris nodig heeft",
       "Er is een grote gevel- of liftrenovatie beslist en kandidaat-kopers schrikken van hun aandeel",
@@ -834,7 +848,7 @@ export const situations: Situation[] = [
       },
       {
         title: "Het asbestattest voor de gemene delen",
-        body: "Sinds 1 mei 2025 moet bij de overdracht van een appartement in een gebouw met bouwjaar vóór 2001 niet alleen een asbestattest voor uw eigen kavel beschikbaar zijn, maar ook een attest voor de gemeenschappelijk gebruikte delen. Dat tweede attest wordt niet door u opgemaakt, maar door de vereniging van mede-eigenaars, doorgaans via de syndicus. Alle verenigingen moeten er uiterlijk tegen 1 januari 2027 over beschikken. Ontbreekt het in uw gebouw nog, dan is dat vandaag een van de vaakst voorkomende oorzaken van uitstel vlak vóór de akte. Vraag het dus vroeg op — en niet pas wanneer de notaris ernaar vraagt.",
+        body: "Vanaf 1 januari 2027 moet bij de overdracht van een appartement in een gebouw met bouwjaar vóór 2001 niet alleen een asbestattest voor uw eigen kavel beschikbaar zijn, maar ook een attest voor de gemene delen; ontbreekt het, dan blokkeert de overdracht volgens de OVAM. Dat tweede attest wordt niet door u opgemaakt, maar door de vereniging van mede-eigenaars, doorgaans via de syndicus. Alle verenigingen moeten er uiterlijk op 31 december 2026 over beschikken. Ontbreekt het in uw gebouw nog, dan is dat vandaag een van de vaakst voorkomende oorzaken van uitstel vlak vóór de akte. Vraag het dus vroeg op — en niet pas wanneer de notaris ernaar vraagt.",
       },
       {
         title: "Openstaande lasten en een leeg reservefonds",
@@ -874,6 +888,7 @@ export const situations: Situation[] = [
       "energie-renovatieplicht-vlaanderen-2026",
       "ontbrekend-busnummer-onvergund-appartement-antwerpen",
       "hoe-snel-verkopen-en-geld-ontvangen",
+      "te-renoveren-appartement-verkopen",
     ],
     faqs: [
       {
@@ -894,7 +909,7 @@ export const situations: Situation[] = [
       {
         question: "Is er een asbestattest nodig voor de gemene delen van mijn gebouw?",
         answer:
-          "Bij een gebouw met bouwjaar vóór 2001 wel. Sinds 1 mei 2025 moet er bij de overdracht van een appartement ook een asbestattest zijn voor de gemeenschappelijk gebruikte delen, opgemaakt in opdracht van de vereniging van mede-eigenaars. Alle verenigingen moeten er tegen 1 januari 2027 over beschikken. Vraag het tijdig op bij uw syndicus, want een ontbrekend attest is vandaag een van de vaakst voorkomende oorzaken van uitstel vlak vóór de akte.",
+          "Bij een gebouw met bouwjaar vóór 2001 wel. Vanaf 1 januari 2027 moet er bij de overdracht van een appartement ook een asbestattest zijn voor de gemene delen, opgemaakt in opdracht van de vereniging van mede-eigenaars. Alle verenigingen moeten er uiterlijk op 31 december 2026 over beschikken; bestaat het attest al, dan deelt u het nu al mee. Vraag het tijdig op bij uw syndicus, want een ontbrekend attest is vandaag een van de vaakst voorkomende oorzaken van uitstel vlak vóór de akte.",
       },
       {
         question: "Koopt u ook een appartement met een huurder erin?",
@@ -1701,7 +1716,7 @@ export const situations: Situation[] = [
       },
       {
         heading: "Wat een pand in Antwerpen vandaag waard is",
-        body: "De mediaanprijs van een woonhuis lag in het eerste kwartaal van 2026 rond 370.000 euro in de meeste Antwerpse districten en iets hoger in het district Antwerpen zelf (bron: huisprijzen.be). Achter dat cijfer zit een enorme spreiding. Een instapklaar rijhuis in Oud-Berchem of Zurenborg zit er ver boven; een renovatiepand in Deurne-Noord of Antwerpen-Noord er ver onder. Het bouwjaar voorspelt de renovatiekost: bijna de helft van de woningen in Borgerhout en Berchem dateert van vóór 1946, in Deurne, Merksem en Wilrijk domineert de periode 1946–1970.\n\nDaar komen Antwerpse regels bij die de waarde bepalen: de bouwcode beschermt eengezinswoningen tegen opdeling tenzij één woning van minstens 100 vierkante meter met 15 vierkante meter buitenruimte behouden blijft, het beschermd stadsgezicht in Zurenborg beperkt wat u aan gevel en dak mag doen, de luchthavenzone in Deurne-Zuid beperkt bijgebouwen, en een woning die twaalf maanden leegstaat, kan op het stedelijke leegstandsregister komen met een jaarlijks stijgende heffing. Ons bod houdt met dat alles rekening en benoemt het.",
+        body: "De mediaanprijs van een woonhuis lag in het eerste kwartaal van 2026 rond 370.000 euro in de meeste Antwerpse districten en iets hoger in het district Antwerpen zelf (bron: huisprijzen.be). Achter dat cijfer zit een enorme spreiding. Een instapklaar rijhuis in Oud-Berchem of Zurenborg zit er ver boven; een renovatiepand in Deurne-Noord of Antwerpen-Noord er ver onder. Het bouwjaar voorspelt de renovatiekost: bijna de helft van de woningen in Borgerhout en Berchem dateert van vóór 1946, in Deurne, Merksem en Wilrijk domineert de periode 1946–1970.\n\nDaar komen Antwerpse regels bij die de waarde bepalen: de bouwcode beschermt eengezinswoningen tot 350 vierkante meter bruto vloeroppervlakte tegen opdeling en eist bij grotere panden minstens één woning van 130 vierkante meter met 15 vierkante meter buitenruimte, het beschermd stadsgezicht in Zurenborg beperkt wat u aan gevel en dak mag doen, de luchthavenzone in Deurne-Zuid beperkt bijgebouwen, en een woning die twaalf maanden leegstaat, kan op het stedelijke leegstandsregister komen met een jaarlijks stijgende heffing. Ons bod houdt met dat alles rekening en benoemt het.",
       },
       {
         heading: "Drie Antwerpse dossiers",
@@ -1726,6 +1741,7 @@ export const situations: Situation[] = [
       "opkoper-of-makelaar-verschil",
       "verkoop-kosten-berekenen",
       "keuringen-bij-verkoop-woning",
+      "te-renoveren-huis-verkopen-antwerpen",
     ],
     faqs: [
       {
