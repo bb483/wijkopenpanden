@@ -16,8 +16,16 @@ import type { Article } from "@/content/types";
 
 const BASE_URL = "https://wijkopenpanden.be";
 
+// Inline-opmaak in section.body: [tekst](https://...) wordt een externe link,
+// **tekst** wordt vet. Links eerst, zodat [**naam**](url) een vette link geeft
+// die de linkkleur behoudt.
 function boldify(text: string): string {
-  return text.replace(/\*\*(.+?)\*\*/g, '<strong style="font-weight:600;color:#1C1610">$1</strong>');
+  return text
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)"<>]+)\)/g, (_match, label: string, url: string) => {
+      const inner = label.replace(/\*\*(.+?)\*\*/g, '<strong style="font-weight:600">$1</strong>');
+      return `<a href="${url}" target="_blank" rel="noopener" style="color:#7a5c1e;text-decoration:underline;text-underline-offset:2px">${inner}</a>`;
+    })
+    .replace(/\*\*(.+?)\*\*/g, '<strong style="font-weight:600;color:#1C1610">$1</strong>');
 }
 
 function renderBody(body: string) {
