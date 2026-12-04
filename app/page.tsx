@@ -33,7 +33,9 @@ export const metadata: Metadata = {
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
+  // Bewust geen "RealEstateAgent": wij zijn geen makelaar en bemiddelen niet,
+  // wij kopen voor eigen rekening.
+  "@type": "LocalBusiness",
   name: "wijkopenpanden.be",
   url: "https://wijkopenpanden.be",
   telephone: "+32492779475",
